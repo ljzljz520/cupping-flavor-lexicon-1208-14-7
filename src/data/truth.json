@@ -1,0 +1,7428 @@
+{
+  "R0001": [
+    "rose",
+    "pineapple",
+    "orange",
+    "mango"
+  ],
+  "R0002": [
+    "mango",
+    "raspberry",
+    "lemon",
+    "orange",
+    "caramel",
+    "caramel",
+    "hazelnut",
+    "almond"
+  ],
+  "R0003": [
+    "rose",
+    "toasted",
+    "raspberry",
+    "caramel",
+    "hazelnut",
+    "hazelnut",
+    "honey"
+  ],
+  "R0004": [
+    "jasmine",
+    "jasmine",
+    "pineapple",
+    "raspberry",
+    "blackcurrant",
+    "caramel"
+  ],
+  "R0005": [
+    "honey",
+    "raspberry",
+    "mango",
+    "mango",
+    "clove",
+    "cinnamon"
+  ],
+  "R0006": [
+    "honey",
+    "hazelnut",
+    "lemon",
+    "pineapple",
+    "almond",
+    "dark_chocolate"
+  ],
+  "R0007": [
+    "lemon",
+    "orange",
+    "clove",
+    "rose",
+    "dark_chocolate",
+    "jasmine",
+    "honey",
+    "honey"
+  ],
+  "R0008": [
+    "raspberry",
+    "raspberry",
+    "toasted",
+    "hazelnut"
+  ],
+  "R0009": [
+    "clove",
+    "clove",
+    "toasted",
+    "almond",
+    "rose",
+    "honey",
+    "lemon"
+  ],
+  "R0010": [
+    "toasted",
+    "raspberry",
+    "cinnamon"
+  ],
+  "R0011": [
+    "honey",
+    "raspberry",
+    "mango",
+    "jasmine"
+  ],
+  "R0012": [
+    "caramel",
+    "almond",
+    "orange",
+    "raspberry"
+  ],
+  "R0013": [
+    "mango",
+    "rose",
+    "honey",
+    "honey",
+    "jasmine",
+    "clove",
+    "clove",
+    "blackcurrant"
+  ],
+  "R0014": [
+    "mango",
+    "dark_chocolate",
+    "dark_chocolate",
+    "hazelnut",
+    "hazelnut"
+  ],
+  "R0015": [
+    "orange",
+    "orange",
+    "honey",
+    "cinnamon",
+    "jasmine",
+    "jasmine"
+  ],
+  "R0016": [
+    "clove",
+    "clove",
+    "pineapple",
+    "raspberry",
+    "honey",
+    "jasmine",
+    "almond",
+    "mango"
+  ],
+  "R0017": [
+    "almond",
+    "almond",
+    "clove",
+    "caramel",
+    "honey",
+    "orange",
+    "orange",
+    "mango",
+    "mango"
+  ],
+  "R0018": [
+    "caramel",
+    "cinnamon",
+    "honey",
+    "dark_chocolate"
+  ],
+  "R0019": [
+    "jasmine",
+    "raspberry",
+    "lemon"
+  ],
+  "R0020": [
+    "cinnamon",
+    "caramel",
+    "almond",
+    "toasted",
+    "raspberry",
+    "pineapple"
+  ],
+  "R0021": [
+    "dark_chocolate",
+    "jasmine",
+    "blackcurrant",
+    "toasted",
+    "pineapple",
+    "cinnamon",
+    "mango"
+  ],
+  "R0022": [
+    "hazelnut",
+    "orange",
+    "jasmine",
+    "blackcurrant",
+    "blackcurrant",
+    "clove",
+    "toasted"
+  ],
+  "R0023": [
+    "almond",
+    "honey",
+    "dark_chocolate",
+    "dark_chocolate",
+    "clove"
+  ],
+  "R0024": [
+    "jasmine",
+    "orange",
+    "pineapple"
+  ],
+  "R0025": [
+    "clove",
+    "honey",
+    "almond",
+    "honey"
+  ],
+  "R0026": [
+    "raspberry",
+    "honey",
+    "mango"
+  ],
+  "R0027": [
+    "honey",
+    "rose",
+    "jasmine",
+    "almond"
+  ],
+  "R0028": [
+    "orange",
+    "mango",
+    "mango",
+    "dark_chocolate",
+    "clove",
+    "hazelnut",
+    "almond"
+  ],
+  "R0029": [
+    "hazelnut",
+    "hazelnut",
+    "dark_chocolate",
+    "jasmine",
+    "rose",
+    "lemon",
+    "cinnamon"
+  ],
+  "R0030": [
+    "caramel",
+    "blackcurrant",
+    "pineapple",
+    "lemon",
+    "honey"
+  ],
+  "R0031": [
+    "toasted",
+    "dark_chocolate",
+    "hazelnut",
+    "pineapple",
+    "orange",
+    "caramel",
+    "jasmine"
+  ],
+  "R0032": [
+    "hazelnut",
+    "mango",
+    "dark_chocolate",
+    "rose"
+  ],
+  "R0033": [
+    "jasmine",
+    "honey",
+    "rose",
+    "blackcurrant",
+    "clove",
+    "clove"
+  ],
+  "R0034": [
+    "toasted",
+    "hazelnut",
+    "orange",
+    "lemon"
+  ],
+  "R0035": [
+    "dark_chocolate",
+    "caramel",
+    "rose"
+  ],
+  "R0036": [
+    "jasmine",
+    "honey",
+    "toasted",
+    "lemon"
+  ],
+  "R0037": [
+    "dark_chocolate",
+    "dark_chocolate",
+    "toasted",
+    "orange",
+    "mango",
+    "honey",
+    "clove"
+  ],
+  "R0038": [
+    "hazelnut",
+    "raspberry",
+    "pineapple",
+    "pineapple"
+  ],
+  "R0039": [
+    "blackcurrant",
+    "jasmine",
+    "orange",
+    "pineapple",
+    "dark_chocolate"
+  ],
+  "R0040": [
+    "lemon",
+    "jasmine",
+    "cinnamon"
+  ],
+  "R0041": [
+    "honey",
+    "pineapple",
+    "pineapple",
+    "toasted"
+  ],
+  "R0042": [
+    "toasted",
+    "caramel",
+    "jasmine",
+    "lemon",
+    "honey",
+    "blackcurrant"
+  ],
+  "R0043": [
+    "mango",
+    "lemon",
+    "raspberry",
+    "clove"
+  ],
+  "R0044": [
+    "pineapple",
+    "lemon",
+    "raspberry",
+    "orange",
+    "almond"
+  ],
+  "R0045": [
+    "caramel",
+    "caramel",
+    "toasted",
+    "mango"
+  ],
+  "R0046": [
+    "orange",
+    "mango",
+    "raspberry"
+  ],
+  "R0047": [
+    "caramel",
+    "almond",
+    "toasted"
+  ],
+  "R0048": [
+    "rose",
+    "almond",
+    "pineapple",
+    "orange",
+    "toasted"
+  ],
+  "R0049": [
+    "honey",
+    "jasmine",
+    "pineapple",
+    "cinnamon",
+    "toasted",
+    "caramel"
+  ],
+  "R0050": [
+    "jasmine",
+    "pineapple",
+    "pineapple",
+    "lemon",
+    "lemon",
+    "caramel",
+    "raspberry"
+  ],
+  "R0051": [
+    "orange",
+    "caramel",
+    "honey",
+    "almond",
+    "toasted",
+    "rose"
+  ],
+  "R0052": [
+    "toasted",
+    "mango",
+    "orange",
+    "jasmine",
+    "honey",
+    "cinnamon",
+    "caramel",
+    "honey"
+  ],
+  "R0053": [
+    "orange",
+    "orange",
+    "dark_chocolate",
+    "rose",
+    "rose",
+    "honey"
+  ],
+  "R0054": [
+    "almond",
+    "caramel",
+    "honey",
+    "orange",
+    "orange",
+    "jasmine"
+  ],
+  "R0055": [
+    "almond",
+    "blackcurrant",
+    "honey",
+    "orange",
+    "jasmine",
+    "toasted",
+    "pineapple"
+  ],
+  "R0056": [
+    "rose",
+    "cinnamon",
+    "honey"
+  ],
+  "R0057": [
+    "cinnamon",
+    "clove",
+    "honey",
+    "honey",
+    "jasmine"
+  ],
+  "R0058": [
+    "mango",
+    "orange",
+    "toasted",
+    "jasmine",
+    "caramel",
+    "rose"
+  ],
+  "R0059": [
+    "pineapple",
+    "pineapple",
+    "jasmine",
+    "almond",
+    "clove",
+    "dark_chocolate",
+    "dark_chocolate"
+  ],
+  "R0060": [
+    "almond",
+    "orange",
+    "mango",
+    "jasmine",
+    "raspberry",
+    "dark_chocolate",
+    "caramel",
+    "caramel"
+  ],
+  "R0061": [
+    "cinnamon",
+    "lemon",
+    "jasmine",
+    "caramel",
+    "clove",
+    "raspberry"
+  ],
+  "R0062": [
+    "almond",
+    "almond",
+    "honey",
+    "blackcurrant",
+    "raspberry",
+    "raspberry"
+  ],
+  "R0063": [
+    "blackcurrant",
+    "honey",
+    "lemon"
+  ],
+  "R0064": [
+    "pineapple",
+    "caramel",
+    "caramel",
+    "almond",
+    "blackcurrant",
+    "blackcurrant",
+    "toasted"
+  ],
+  "R0065": [
+    "mango",
+    "hazelnut",
+    "honey",
+    "cinnamon",
+    "orange",
+    "lemon",
+    "caramel"
+  ],
+  "R0066": [
+    "rose",
+    "rose",
+    "blackcurrant",
+    "jasmine"
+  ],
+  "R0067": [
+    "jasmine",
+    "dark_chocolate",
+    "honey",
+    "honey",
+    "orange",
+    "pineapple"
+  ],
+  "R0068": [
+    "mango",
+    "dark_chocolate",
+    "toasted"
+  ],
+  "R0069": [
+    "raspberry",
+    "jasmine",
+    "clove"
+  ],
+  "R0070": [
+    "caramel",
+    "rose",
+    "lemon"
+  ],
+  "R0071": [
+    "rose",
+    "dark_chocolate",
+    "cinnamon",
+    "toasted",
+    "toasted",
+    "lemon"
+  ],
+  "R0072": [
+    "cinnamon",
+    "caramel",
+    "mango",
+    "hazelnut",
+    "almond"
+  ],
+  "R0073": [
+    "almond",
+    "pineapple",
+    "mango",
+    "jasmine"
+  ],
+  "R0074": [
+    "blackcurrant",
+    "blackcurrant",
+    "jasmine",
+    "orange"
+  ],
+  "R0075": [
+    "raspberry",
+    "dark_chocolate",
+    "dark_chocolate",
+    "honey",
+    "mango",
+    "pineapple",
+    "pineapple",
+    "toasted",
+    "cinnamon",
+    "cinnamon"
+  ],
+  "R0076": [
+    "blackcurrant",
+    "blackcurrant",
+    "orange",
+    "orange",
+    "rose",
+    "rose",
+    "raspberry",
+    "pineapple",
+    "pineapple"
+  ],
+  "R0077": [
+    "almond",
+    "almond",
+    "honey",
+    "pineapple",
+    "dark_chocolate"
+  ],
+  "R0078": [
+    "honey",
+    "pineapple",
+    "clove"
+  ],
+  "R0079": [
+    "hazelnut",
+    "rose",
+    "rose",
+    "clove",
+    "honey",
+    "almond",
+    "blackcurrant",
+    "jasmine"
+  ],
+  "R0080": [
+    "jasmine",
+    "toasted",
+    "pineapple",
+    "pineapple"
+  ],
+  "R0081": [
+    "lemon",
+    "raspberry",
+    "raspberry",
+    "toasted",
+    "almond",
+    "almond"
+  ],
+  "R0082": [
+    "honey",
+    "caramel",
+    "toasted",
+    "clove",
+    "mango",
+    "almond"
+  ],
+  "R0083": [
+    "jasmine",
+    "dark_chocolate",
+    "hazelnut"
+  ],
+  "R0084": [
+    "honey",
+    "almond",
+    "clove",
+    "clove",
+    "dark_chocolate",
+    "dark_chocolate",
+    "orange",
+    "blackcurrant",
+    "blackcurrant",
+    "mango"
+  ],
+  "R0085": [
+    "raspberry",
+    "jasmine",
+    "mango",
+    "cinnamon"
+  ],
+  "R0086": [
+    "pineapple",
+    "toasted",
+    "mango"
+  ],
+  "R0087": [
+    "caramel",
+    "jasmine",
+    "hazelnut"
+  ],
+  "R0088": [
+    "lemon",
+    "pineapple",
+    "cinnamon",
+    "hazelnut",
+    "hazelnut",
+    "orange"
+  ],
+  "R0089": [
+    "dark_chocolate",
+    "orange",
+    "pineapple",
+    "mango",
+    "lemon",
+    "rose",
+    "toasted",
+    "toasted"
+  ],
+  "R0090": [
+    "almond",
+    "toasted",
+    "pineapple"
+  ],
+  "R0091": [
+    "hazelnut",
+    "blackcurrant",
+    "rose",
+    "dark_chocolate"
+  ],
+  "R0092": [
+    "almond",
+    "orange",
+    "honey"
+  ],
+  "R0093": [
+    "orange",
+    "honey",
+    "lemon",
+    "mango",
+    "rose",
+    "pineapple",
+    "blackcurrant"
+  ],
+  "R0094": [
+    "rose",
+    "blackcurrant",
+    "dark_chocolate",
+    "dark_chocolate"
+  ],
+  "R0095": [
+    "honey",
+    "caramel",
+    "orange",
+    "almond",
+    "almond",
+    "raspberry",
+    "raspberry"
+  ],
+  "R0096": [
+    "almond",
+    "toasted",
+    "mango",
+    "orange",
+    "cinnamon",
+    "blackcurrant",
+    "blackcurrant",
+    "jasmine"
+  ],
+  "R0097": [
+    "toasted",
+    "blackcurrant",
+    "cinnamon",
+    "mango"
+  ],
+  "R0098": [
+    "clove",
+    "rose",
+    "hazelnut",
+    "blackcurrant",
+    "pineapple",
+    "lemon",
+    "lemon",
+    "caramel"
+  ],
+  "R0099": [
+    "toasted",
+    "lemon",
+    "pineapple",
+    "blackcurrant",
+    "rose"
+  ],
+  "R0100": [
+    "caramel",
+    "caramel",
+    "pineapple",
+    "clove"
+  ],
+  "R0101": [
+    "mango",
+    "dark_chocolate",
+    "orange",
+    "almond",
+    "jasmine"
+  ],
+  "R0102": [
+    "lemon",
+    "lemon",
+    "blackcurrant",
+    "almond",
+    "pineapple",
+    "pineapple",
+    "honey"
+  ],
+  "R0103": [
+    "honey",
+    "cinnamon",
+    "mango",
+    "clove",
+    "blackcurrant",
+    "toasted"
+  ],
+  "R0104": [
+    "clove",
+    "almond",
+    "cinnamon",
+    "honey",
+    "raspberry"
+  ],
+  "R0105": [
+    "pineapple",
+    "jasmine",
+    "clove",
+    "clove",
+    "raspberry",
+    "honey",
+    "cinnamon"
+  ],
+  "R0106": [
+    "almond",
+    "jasmine",
+    "pineapple",
+    "clove",
+    "orange",
+    "raspberry",
+    "toasted"
+  ],
+  "R0107": [
+    "toasted",
+    "pineapple",
+    "jasmine",
+    "raspberry",
+    "raspberry",
+    "almond",
+    "orange"
+  ],
+  "R0108": [
+    "mango",
+    "caramel",
+    "orange",
+    "cinnamon",
+    "jasmine",
+    "dark_chocolate",
+    "toasted"
+  ],
+  "R0109": [
+    "raspberry",
+    "raspberry",
+    "cinnamon",
+    "clove",
+    "toasted",
+    "honey",
+    "blackcurrant",
+    "blackcurrant",
+    "jasmine"
+  ],
+  "R0110": [
+    "clove",
+    "pineapple",
+    "cinnamon"
+  ],
+  "R0111": [
+    "clove",
+    "caramel",
+    "hazelnut",
+    "hazelnut",
+    "mango"
+  ],
+  "R0112": [
+    "rose",
+    "orange",
+    "cinnamon",
+    "pineapple",
+    "toasted",
+    "jasmine"
+  ],
+  "R0113": [
+    "cinnamon",
+    "caramel",
+    "honey",
+    "raspberry",
+    "raspberry",
+    "blackcurrant",
+    "rose",
+    "hazelnut"
+  ],
+  "R0114": [
+    "mango",
+    "mango",
+    "toasted",
+    "hazelnut",
+    "pineapple"
+  ],
+  "R0115": [
+    "clove",
+    "dark_chocolate",
+    "blackcurrant",
+    "blackcurrant",
+    "mango"
+  ],
+  "R0116": [
+    "jasmine",
+    "caramel",
+    "lemon",
+    "orange",
+    "orange",
+    "raspberry",
+    "blackcurrant"
+  ],
+  "R0117": [
+    "mango",
+    "honey",
+    "raspberry",
+    "raspberry",
+    "caramel"
+  ],
+  "R0118": [
+    "mango",
+    "orange",
+    "clove",
+    "rose",
+    "rose",
+    "rose"
+  ],
+  "R0119": [
+    "mango",
+    "lemon",
+    "blackcurrant"
+  ],
+  "R0120": [
+    "orange",
+    "rose",
+    "cinnamon",
+    "pineapple",
+    "raspberry"
+  ],
+  "R0121": [
+    "almond",
+    "rose",
+    "rose",
+    "pineapple",
+    "mango",
+    "jasmine",
+    "cinnamon",
+    "lemon",
+    "lemon"
+  ],
+  "R0122": [
+    "honey",
+    "almond",
+    "toasted",
+    "orange",
+    "blackcurrant"
+  ],
+  "R0123": [
+    "honey",
+    "toasted",
+    "jasmine",
+    "jasmine",
+    "caramel"
+  ],
+  "R0124": [
+    "raspberry",
+    "raspberry",
+    "almond",
+    "caramel",
+    "mango"
+  ],
+  "R0125": [
+    "mango",
+    "clove",
+    "clove",
+    "caramel",
+    "caramel",
+    "cinnamon",
+    "pineapple"
+  ],
+  "R0126": [
+    "caramel",
+    "almond",
+    "raspberry",
+    "pineapple",
+    "blackcurrant",
+    "blackcurrant",
+    "mango"
+  ],
+  "R0127": [
+    "dark_chocolate",
+    "orange",
+    "clove",
+    "clove",
+    "cinnamon",
+    "lemon"
+  ],
+  "R0128": [
+    "almond",
+    "orange",
+    "hazelnut",
+    "jasmine"
+  ],
+  "R0129": [
+    "clove",
+    "pineapple",
+    "raspberry",
+    "rose",
+    "jasmine",
+    "hazelnut",
+    "orange"
+  ],
+  "R0130": [
+    "toasted",
+    "mango",
+    "almond",
+    "cinnamon",
+    "jasmine",
+    "honey"
+  ],
+  "R0131": [
+    "orange",
+    "toasted",
+    "dark_chocolate",
+    "mango",
+    "lemon",
+    "pineapple",
+    "pineapple"
+  ],
+  "R0132": [
+    "cinnamon",
+    "mango",
+    "clove",
+    "orange",
+    "hazelnut",
+    "honey"
+  ],
+  "R0133": [
+    "blackcurrant",
+    "blackcurrant",
+    "caramel",
+    "dark_chocolate"
+  ],
+  "R0134": [
+    "almond",
+    "almond",
+    "pineapple",
+    "pineapple",
+    "toasted",
+    "cinnamon"
+  ],
+  "R0135": [
+    "dark_chocolate",
+    "caramel",
+    "hazelnut",
+    "hazelnut",
+    "orange",
+    "almond",
+    "lemon"
+  ],
+  "R0136": [
+    "rose",
+    "pineapple",
+    "toasted",
+    "almond",
+    "mango"
+  ],
+  "R0137": [
+    "caramel",
+    "raspberry",
+    "clove",
+    "cinnamon",
+    "toasted",
+    "almond"
+  ],
+  "R0138": [
+    "orange",
+    "hazelnut",
+    "raspberry"
+  ],
+  "R0139": [
+    "mango",
+    "mango",
+    "clove",
+    "cinnamon",
+    "raspberry",
+    "raspberry",
+    "toasted",
+    "orange"
+  ],
+  "R0140": [
+    "raspberry",
+    "caramel",
+    "pineapple",
+    "jasmine",
+    "almond",
+    "rose",
+    "mango"
+  ],
+  "R0141": [
+    "almond",
+    "caramel",
+    "mango",
+    "jasmine"
+  ],
+  "R0142": [
+    "pineapple",
+    "honey",
+    "clove",
+    "orange",
+    "toasted",
+    "almond"
+  ],
+  "R0143": [
+    "dark_chocolate",
+    "dark_chocolate",
+    "mango",
+    "pineapple",
+    "clove",
+    "honey",
+    "jasmine",
+    "jasmine",
+    "lemon"
+  ],
+  "R0144": [
+    "rose",
+    "clove",
+    "hazelnut",
+    "hazelnut",
+    "honey",
+    "blackcurrant",
+    "raspberry"
+  ],
+  "R0145": [
+    "caramel",
+    "raspberry",
+    "pineapple"
+  ],
+  "R0146": [
+    "cinnamon",
+    "toasted",
+    "mango",
+    "jasmine"
+  ],
+  "R0147": [
+    "toasted",
+    "rose",
+    "hazelnut",
+    "lemon"
+  ],
+  "R0148": [
+    "mango",
+    "almond",
+    "rose",
+    "rose",
+    "blackcurrant",
+    "honey",
+    "clove",
+    "cinnamon"
+  ],
+  "R0149": [
+    "orange",
+    "almond",
+    "mango",
+    "caramel",
+    "jasmine",
+    "blackcurrant",
+    "blackcurrant"
+  ],
+  "R0150": [
+    "honey",
+    "orange",
+    "caramel"
+  ],
+  "R0151": [
+    "dark_chocolate",
+    "mango",
+    "rose",
+    "lemon",
+    "toasted",
+    "raspberry",
+    "raspberry",
+    "pineapple",
+    "pineapple"
+  ],
+  "R0152": [
+    "mango",
+    "mango",
+    "almond",
+    "orange",
+    "toasted",
+    "dark_chocolate",
+    "hazelnut",
+    "jasmine"
+  ],
+  "R0153": [
+    "toasted",
+    "blackcurrant",
+    "dark_chocolate",
+    "honey",
+    "almond",
+    "lemon"
+  ],
+  "R0154": [
+    "clove",
+    "blackcurrant",
+    "orange"
+  ],
+  "R0155": [
+    "pineapple",
+    "clove",
+    "jasmine",
+    "caramel",
+    "caramel"
+  ],
+  "R0156": [
+    "cinnamon",
+    "raspberry",
+    "dark_chocolate",
+    "honey",
+    "toasted"
+  ],
+  "R0157": [
+    "orange",
+    "cinnamon",
+    "dark_chocolate",
+    "jasmine",
+    "rose",
+    "clove"
+  ],
+  "R0158": [
+    "almond",
+    "cinnamon",
+    "clove",
+    "toasted",
+    "honey",
+    "pineapple",
+    "hazelnut",
+    "hazelnut"
+  ],
+  "R0159": [
+    "rose",
+    "toasted",
+    "jasmine",
+    "clove",
+    "orange",
+    "almond",
+    "pineapple"
+  ],
+  "R0160": [
+    "blackcurrant",
+    "toasted",
+    "honey"
+  ],
+  "R0161": [
+    "raspberry",
+    "pineapple",
+    "honey",
+    "orange",
+    "caramel"
+  ],
+  "R0162": [
+    "clove",
+    "clove",
+    "honey",
+    "hazelnut",
+    "hazelnut",
+    "toasted",
+    "caramel",
+    "cinnamon",
+    "cinnamon",
+    "blackcurrant"
+  ],
+  "R0163": [
+    "toasted",
+    "orange",
+    "blackcurrant",
+    "lemon",
+    "raspberry"
+  ],
+  "R0164": [
+    "caramel",
+    "honey",
+    "honey",
+    "cinnamon",
+    "toasted",
+    "orange"
+  ],
+  "R0165": [
+    "orange",
+    "orange",
+    "almond",
+    "raspberry"
+  ],
+  "R0166": [
+    "clove",
+    "almond",
+    "orange",
+    "jasmine",
+    "honey"
+  ],
+  "R0167": [
+    "caramel",
+    "lemon",
+    "lemon",
+    "hazelnut",
+    "hazelnut"
+  ],
+  "R0168": [
+    "toasted",
+    "mango",
+    "raspberry",
+    "raspberry",
+    "blackcurrant",
+    "rose",
+    "lemon"
+  ],
+  "R0169": [
+    "caramel",
+    "dark_chocolate",
+    "dark_chocolate",
+    "cinnamon"
+  ],
+  "R0170": [
+    "pineapple",
+    "cinnamon",
+    "cinnamon",
+    "mango",
+    "mango",
+    "honey",
+    "raspberry",
+    "dark_chocolate",
+    "rose"
+  ],
+  "R0171": [
+    "almond",
+    "clove",
+    "hazelnut"
+  ],
+  "R0172": [
+    "raspberry",
+    "cinnamon",
+    "mango",
+    "mango",
+    "honey",
+    "jasmine",
+    "toasted"
+  ],
+  "R0173": [
+    "cinnamon",
+    "cinnamon",
+    "jasmine",
+    "orange"
+  ],
+  "R0174": [
+    "lemon",
+    "almond",
+    "dark_chocolate",
+    "raspberry"
+  ],
+  "R0175": [
+    "hazelnut",
+    "mango",
+    "cinnamon",
+    "cinnamon",
+    "honey",
+    "blackcurrant",
+    "orange",
+    "raspberry"
+  ],
+  "R0176": [
+    "cinnamon",
+    "cinnamon",
+    "honey",
+    "raspberry",
+    "mango"
+  ],
+  "R0177": [
+    "jasmine",
+    "jasmine",
+    "raspberry",
+    "raspberry",
+    "toasted",
+    "rose",
+    "cinnamon",
+    "clove"
+  ],
+  "R0178": [
+    "blackcurrant",
+    "jasmine",
+    "orange",
+    "honey",
+    "cinnamon"
+  ],
+  "R0179": [
+    "raspberry",
+    "hazelnut",
+    "honey",
+    "rose",
+    "jasmine",
+    "blackcurrant",
+    "clove",
+    "clove"
+  ],
+  "R0180": [
+    "jasmine",
+    "honey",
+    "honey",
+    "hazelnut",
+    "rose",
+    "almond",
+    "caramel",
+    "lemon"
+  ],
+  "R0181": [
+    "almond",
+    "raspberry",
+    "clove",
+    "toasted",
+    "pineapple",
+    "orange",
+    "lemon"
+  ],
+  "R0182": [
+    "raspberry",
+    "blackcurrant",
+    "jasmine",
+    "almond",
+    "clove"
+  ],
+  "R0183": [
+    "caramel",
+    "honey",
+    "cinnamon",
+    "jasmine",
+    "orange",
+    "toasted",
+    "dark_chocolate"
+  ],
+  "R0184": [
+    "clove",
+    "raspberry",
+    "honey"
+  ],
+  "R0185": [
+    "dark_chocolate",
+    "honey",
+    "orange",
+    "cinnamon",
+    "clove",
+    "pineapple",
+    "mango"
+  ],
+  "R0186": [
+    "hazelnut",
+    "blackcurrant",
+    "caramel",
+    "toasted",
+    "almond",
+    "orange",
+    "jasmine"
+  ],
+  "R0187": [
+    "jasmine",
+    "mango",
+    "mango",
+    "rose",
+    "almond",
+    "toasted",
+    "cinnamon",
+    "lemon"
+  ],
+  "R0188": [
+    "dark_chocolate",
+    "toasted",
+    "rose",
+    "rose",
+    "honey",
+    "pineapple",
+    "mango",
+    "almond"
+  ],
+  "R0189": [
+    "dark_chocolate",
+    "hazelnut",
+    "jasmine",
+    "blackcurrant",
+    "raspberry"
+  ],
+  "R0190": [
+    "almond",
+    "raspberry",
+    "jasmine",
+    "caramel",
+    "honey",
+    "lemon",
+    "pineapple"
+  ],
+  "R0191": [
+    "cinnamon",
+    "honey",
+    "toasted",
+    "rose"
+  ],
+  "R0192": [
+    "lemon",
+    "mango",
+    "toasted"
+  ],
+  "R0193": [
+    "raspberry",
+    "blackcurrant",
+    "blackcurrant",
+    "toasted",
+    "orange",
+    "pineapple"
+  ],
+  "R0194": [
+    "blackcurrant",
+    "clove",
+    "mango",
+    "lemon",
+    "cinnamon",
+    "hazelnut"
+  ],
+  "R0195": [
+    "mango",
+    "jasmine",
+    "clove",
+    "orange",
+    "lemon",
+    "raspberry",
+    "toasted"
+  ],
+  "R0196": [
+    "blackcurrant",
+    "almond",
+    "honey",
+    "raspberry",
+    "clove"
+  ],
+  "R0197": [
+    "caramel",
+    "cinnamon",
+    "jasmine",
+    "orange",
+    "honey",
+    "almond",
+    "clove"
+  ],
+  "R0198": [
+    "pineapple",
+    "clove",
+    "almond"
+  ],
+  "R0199": [
+    "hazelnut",
+    "caramel",
+    "rose",
+    "jasmine",
+    "honey",
+    "raspberry",
+    "pineapple"
+  ],
+  "R0200": [
+    "mango",
+    "rose",
+    "hazelnut"
+  ],
+  "R0201": [
+    "toasted",
+    "pineapple",
+    "rose",
+    "orange"
+  ],
+  "R0202": [
+    "toasted",
+    "orange",
+    "cinnamon",
+    "honey"
+  ],
+  "R0203": [
+    "orange",
+    "toasted",
+    "raspberry",
+    "pineapple",
+    "caramel",
+    "honey"
+  ],
+  "R0204": [
+    "blackcurrant",
+    "mango",
+    "dark_chocolate",
+    "clove",
+    "almond"
+  ],
+  "R0205": [
+    "honey",
+    "mango",
+    "cinnamon",
+    "blackcurrant",
+    "raspberry"
+  ],
+  "R0206": [
+    "toasted",
+    "pineapple",
+    "mango",
+    "caramel",
+    "rose"
+  ],
+  "R0207": [
+    "orange",
+    "cinnamon",
+    "hazelnut",
+    "hazelnut",
+    "caramel"
+  ],
+  "R0208": [
+    "pineapple",
+    "honey",
+    "rose",
+    "clove",
+    "jasmine",
+    "hazelnut"
+  ],
+  "R0209": [
+    "toasted",
+    "rose",
+    "caramel"
+  ],
+  "R0210": [
+    "pineapple",
+    "clove",
+    "dark_chocolate",
+    "mango",
+    "toasted"
+  ],
+  "R0211": [
+    "dark_chocolate",
+    "almond",
+    "honey",
+    "clove",
+    "orange"
+  ],
+  "R0212": [
+    "honey",
+    "honey",
+    "pineapple",
+    "lemon",
+    "cinnamon",
+    "raspberry",
+    "raspberry",
+    "hazelnut"
+  ],
+  "R0213": [
+    "dark_chocolate",
+    "mango",
+    "lemon",
+    "orange",
+    "caramel",
+    "jasmine",
+    "clove",
+    "clove"
+  ],
+  "R0214": [
+    "lemon",
+    "dark_chocolate",
+    "jasmine",
+    "mango"
+  ],
+  "R0215": [
+    "cinnamon",
+    "hazelnut",
+    "hazelnut",
+    "almond",
+    "orange",
+    "honey",
+    "toasted"
+  ],
+  "R0216": [
+    "raspberry",
+    "jasmine",
+    "rose",
+    "rose",
+    "honey",
+    "honey",
+    "clove"
+  ],
+  "R0217": [
+    "toasted",
+    "pineapple",
+    "pineapple",
+    "mango",
+    "raspberry",
+    "cinnamon"
+  ],
+  "R0218": [
+    "hazelnut",
+    "cinnamon",
+    "jasmine",
+    "orange"
+  ],
+  "R0219": [
+    "clove",
+    "mango",
+    "raspberry"
+  ],
+  "R0220": [
+    "caramel",
+    "toasted",
+    "mango",
+    "mango",
+    "orange",
+    "jasmine",
+    "raspberry",
+    "clove"
+  ],
+  "R0221": [
+    "clove",
+    "almond",
+    "almond",
+    "honey",
+    "dark_chocolate",
+    "toasted"
+  ],
+  "R0222": [
+    "lemon",
+    "almond",
+    "pineapple",
+    "mango"
+  ],
+  "R0223": [
+    "caramel",
+    "jasmine",
+    "rose",
+    "rose"
+  ],
+  "R0224": [
+    "jasmine",
+    "caramel",
+    "caramel",
+    "mango",
+    "honey",
+    "honey",
+    "toasted",
+    "almond"
+  ],
+  "R0225": [
+    "hazelnut",
+    "almond",
+    "mango"
+  ],
+  "R0226": [
+    "rose",
+    "hazelnut",
+    "orange",
+    "mango",
+    "lemon"
+  ],
+  "R0227": [
+    "jasmine",
+    "mango",
+    "caramel",
+    "almond",
+    "almond",
+    "toasted",
+    "dark_chocolate",
+    "clove",
+    "clove"
+  ],
+  "R0228": [
+    "pineapple",
+    "raspberry",
+    "caramel",
+    "clove",
+    "mango"
+  ],
+  "R0229": [
+    "pineapple",
+    "blackcurrant",
+    "hazelnut",
+    "lemon"
+  ],
+  "R0230": [
+    "caramel",
+    "caramel",
+    "orange",
+    "honey",
+    "cinnamon",
+    "dark_chocolate",
+    "dark_chocolate",
+    "jasmine"
+  ],
+  "R0231": [
+    "mango",
+    "rose",
+    "toasted",
+    "toasted",
+    "hazelnut"
+  ],
+  "R0232": [
+    "blackcurrant",
+    "rose",
+    "hazelnut",
+    "jasmine",
+    "dark_chocolate",
+    "dark_chocolate"
+  ],
+  "R0233": [
+    "jasmine",
+    "orange",
+    "pineapple",
+    "pineapple",
+    "blackcurrant",
+    "clove"
+  ],
+  "R0234": [
+    "raspberry",
+    "raspberry",
+    "honey",
+    "caramel",
+    "almond",
+    "clove",
+    "clove",
+    "jasmine"
+  ],
+  "R0235": [
+    "almond",
+    "raspberry",
+    "raspberry",
+    "mango"
+  ],
+  "R0236": [
+    "caramel",
+    "orange",
+    "dark_chocolate",
+    "pineapple",
+    "raspberry"
+  ],
+  "R0237": [
+    "caramel",
+    "toasted",
+    "mango",
+    "rose",
+    "raspberry",
+    "honey"
+  ],
+  "R0238": [
+    "clove",
+    "pineapple",
+    "caramel",
+    "hazelnut",
+    "mango",
+    "mango",
+    "raspberry",
+    "honey"
+  ],
+  "R0239": [
+    "raspberry",
+    "toasted",
+    "almond",
+    "hazelnut",
+    "hazelnut",
+    "lemon",
+    "orange"
+  ],
+  "R0240": [
+    "lemon",
+    "orange",
+    "orange",
+    "rose",
+    "jasmine",
+    "toasted"
+  ],
+  "R0241": [
+    "toasted",
+    "orange",
+    "lemon",
+    "rose",
+    "clove",
+    "hazelnut",
+    "almond"
+  ],
+  "R0242": [
+    "honey",
+    "rose",
+    "clove",
+    "orange",
+    "raspberry",
+    "raspberry"
+  ],
+  "R0243": [
+    "hazelnut",
+    "lemon",
+    "orange",
+    "blackcurrant",
+    "clove",
+    "honey"
+  ],
+  "R0244": [
+    "jasmine",
+    "hazelnut",
+    "dark_chocolate",
+    "mango",
+    "raspberry",
+    "raspberry",
+    "orange"
+  ],
+  "R0245": [
+    "lemon",
+    "pineapple",
+    "dark_chocolate",
+    "rose",
+    "mango",
+    "orange",
+    "cinnamon"
+  ],
+  "R0246": [
+    "clove",
+    "toasted",
+    "toasted",
+    "hazelnut",
+    "mango",
+    "cinnamon"
+  ],
+  "R0247": [
+    "orange",
+    "mango",
+    "blackcurrant"
+  ],
+  "R0248": [
+    "pineapple",
+    "hazelnut",
+    "almond",
+    "rose",
+    "clove",
+    "toasted",
+    "dark_chocolate",
+    "dark_chocolate"
+  ],
+  "R0249": [
+    "raspberry",
+    "blackcurrant",
+    "toasted",
+    "dark_chocolate",
+    "honey",
+    "jasmine",
+    "caramel",
+    "caramel"
+  ],
+  "R0250": [
+    "honey",
+    "toasted",
+    "dark_chocolate",
+    "caramel",
+    "orange"
+  ],
+  "R0251": [
+    "caramel",
+    "blackcurrant",
+    "dark_chocolate",
+    "almond",
+    "raspberry",
+    "raspberry",
+    "clove"
+  ],
+  "R0252": [
+    "caramel",
+    "dark_chocolate",
+    "jasmine",
+    "toasted"
+  ],
+  "R0253": [
+    "rose",
+    "caramel",
+    "almond",
+    "raspberry",
+    "toasted",
+    "hazelnut",
+    "honey"
+  ],
+  "R0254": [
+    "lemon",
+    "blackcurrant",
+    "orange",
+    "clove"
+  ],
+  "R0255": [
+    "lemon",
+    "honey",
+    "pineapple",
+    "clove",
+    "orange",
+    "cinnamon",
+    "cinnamon",
+    "mango"
+  ],
+  "R0256": [
+    "orange",
+    "jasmine",
+    "dark_chocolate",
+    "honey",
+    "cinnamon"
+  ],
+  "R0257": [
+    "caramel",
+    "hazelnut",
+    "jasmine",
+    "caramel"
+  ],
+  "R0258": [
+    "cinnamon",
+    "blackcurrant",
+    "caramel",
+    "mango",
+    "mango",
+    "almond",
+    "hazelnut"
+  ],
+  "R0259": [
+    "raspberry",
+    "orange",
+    "hazelnut",
+    "mango",
+    "pineapple",
+    "honey",
+    "honey",
+    "toasted"
+  ],
+  "R0260": [
+    "rose",
+    "toasted",
+    "pineapple",
+    "blackcurrant"
+  ],
+  "R0261": [
+    "raspberry",
+    "almond",
+    "almond",
+    "cinnamon",
+    "rose",
+    "rose",
+    "blackcurrant",
+    "blackcurrant"
+  ],
+  "R0262": [
+    "raspberry",
+    "toasted",
+    "blackcurrant",
+    "blackcurrant",
+    "pineapple",
+    "caramel",
+    "caramel",
+    "clove",
+    "almond"
+  ],
+  "R0263": [
+    "pineapple",
+    "toasted",
+    "raspberry"
+  ],
+  "R0264": [
+    "almond",
+    "almond",
+    "raspberry",
+    "hazelnut",
+    "jasmine"
+  ],
+  "R0265": [
+    "almond",
+    "orange",
+    "honey",
+    "honey",
+    "rose"
+  ],
+  "R0266": [
+    "dark_chocolate",
+    "mango",
+    "rose",
+    "raspberry",
+    "orange",
+    "honey",
+    "jasmine"
+  ],
+  "R0267": [
+    "jasmine",
+    "clove",
+    "caramel",
+    "honey",
+    "pineapple",
+    "pineapple",
+    "cinnamon",
+    "raspberry"
+  ],
+  "R0268": [
+    "mango",
+    "pineapple",
+    "almond",
+    "lemon",
+    "honey",
+    "hazelnut",
+    "raspberry"
+  ],
+  "R0269": [
+    "cinnamon",
+    "jasmine",
+    "clove",
+    "clove",
+    "hazelnut",
+    "caramel",
+    "orange"
+  ],
+  "R0270": [
+    "honey",
+    "caramel",
+    "cinnamon",
+    "blackcurrant",
+    "clove"
+  ],
+  "R0271": [
+    "mango",
+    "toasted",
+    "raspberry",
+    "rose",
+    "hazelnut",
+    "honey"
+  ],
+  "R0272": [
+    "raspberry",
+    "jasmine",
+    "hazelnut",
+    "dark_chocolate",
+    "honey"
+  ],
+  "R0273": [
+    "pineapple",
+    "cinnamon",
+    "cinnamon",
+    "dark_chocolate",
+    "jasmine",
+    "caramel"
+  ],
+  "R0274": [
+    "toasted",
+    "cinnamon",
+    "clove"
+  ],
+  "R0275": [
+    "rose",
+    "rose",
+    "jasmine",
+    "lemon",
+    "mango"
+  ],
+  "R0276": [
+    "orange",
+    "orange",
+    "hazelnut",
+    "clove",
+    "clove"
+  ],
+  "R0277": [
+    "raspberry",
+    "caramel",
+    "honey",
+    "honey"
+  ],
+  "R0278": [
+    "cinnamon",
+    "caramel",
+    "mango",
+    "jasmine",
+    "orange",
+    "toasted"
+  ],
+  "R0279": [
+    "dark_chocolate",
+    "orange",
+    "toasted",
+    "lemon",
+    "lemon",
+    "pineapple",
+    "pineapple"
+  ],
+  "R0280": [
+    "jasmine",
+    "almond",
+    "hazelnut",
+    "pineapple",
+    "orange",
+    "clove"
+  ],
+  "R0281": [
+    "honey",
+    "dark_chocolate",
+    "raspberry",
+    "raspberry",
+    "lemon"
+  ],
+  "R0282": [
+    "caramel",
+    "caramel",
+    "mango",
+    "clove",
+    "clove",
+    "lemon",
+    "cinnamon",
+    "almond",
+    "dark_chocolate"
+  ],
+  "R0283": [
+    "almond",
+    "lemon",
+    "honey",
+    "rose"
+  ],
+  "R0284": [
+    "lemon",
+    "lemon",
+    "pineapple",
+    "caramel",
+    "orange",
+    "almond"
+  ],
+  "R0285": [
+    "hazelnut",
+    "mango",
+    "clove",
+    "raspberry"
+  ],
+  "R0286": [
+    "pineapple",
+    "dark_chocolate",
+    "dark_chocolate",
+    "honey",
+    "raspberry",
+    "mango"
+  ],
+  "R0287": [
+    "lemon",
+    "almond",
+    "orange"
+  ],
+  "R0288": [
+    "raspberry",
+    "clove",
+    "jasmine",
+    "lemon",
+    "almond"
+  ],
+  "R0289": [
+    "orange",
+    "mango",
+    "clove",
+    "pineapple",
+    "rose"
+  ],
+  "R0290": [
+    "almond",
+    "jasmine",
+    "toasted",
+    "honey",
+    "raspberry"
+  ],
+  "R0291": [
+    "almond",
+    "honey",
+    "blackcurrant",
+    "hazelnut",
+    "toasted",
+    "clove",
+    "clove"
+  ],
+  "R0292": [
+    "hazelnut",
+    "almond",
+    "caramel"
+  ],
+  "R0293": [
+    "caramel",
+    "jasmine",
+    "blackcurrant",
+    "blackcurrant",
+    "rose",
+    "raspberry",
+    "pineapple",
+    "hazelnut"
+  ],
+  "R0294": [
+    "caramel",
+    "mango",
+    "dark_chocolate",
+    "almond",
+    "lemon"
+  ],
+  "R0295": [
+    "blackcurrant",
+    "honey",
+    "jasmine",
+    "mango",
+    "caramel"
+  ],
+  "R0296": [
+    "blackcurrant",
+    "blackcurrant",
+    "raspberry",
+    "honey",
+    "orange"
+  ],
+  "R0297": [
+    "raspberry",
+    "almond",
+    "clove",
+    "toasted",
+    "caramel",
+    "cinnamon",
+    "hazelnut"
+  ],
+  "R0298": [
+    "honey",
+    "toasted",
+    "toasted",
+    "orange",
+    "orange"
+  ],
+  "R0299": [
+    "dark_chocolate",
+    "honey",
+    "pineapple",
+    "raspberry",
+    "cinnamon",
+    "mango",
+    "orange"
+  ],
+  "R0300": [
+    "pineapple",
+    "rose",
+    "caramel",
+    "orange"
+  ],
+  "R0301": [
+    "orange",
+    "clove",
+    "cinnamon"
+  ],
+  "R0302": [
+    "toasted",
+    "clove",
+    "orange"
+  ],
+  "R0303": [
+    "blackcurrant",
+    "pineapple",
+    "lemon"
+  ],
+  "R0304": [
+    "cinnamon",
+    "caramel",
+    "jasmine",
+    "mango",
+    "mango",
+    "honey",
+    "hazelnut"
+  ],
+  "R0305": [
+    "blackcurrant",
+    "mango",
+    "caramel",
+    "orange",
+    "jasmine",
+    "almond"
+  ],
+  "R0306": [
+    "blackcurrant",
+    "rose",
+    "jasmine",
+    "cinnamon"
+  ],
+  "R0307": [
+    "almond",
+    "almond",
+    "hazelnut",
+    "clove"
+  ],
+  "R0308": [
+    "mango",
+    "honey",
+    "caramel",
+    "hazelnut"
+  ],
+  "R0309": [
+    "toasted",
+    "honey",
+    "mango",
+    "mango",
+    "toasted"
+  ],
+  "R0310": [
+    "honey",
+    "hazelnut",
+    "dark_chocolate",
+    "caramel",
+    "lemon",
+    "rose",
+    "mango",
+    "mango"
+  ],
+  "R0311": [
+    "dark_chocolate",
+    "jasmine",
+    "toasted"
+  ],
+  "R0312": [
+    "blackcurrant",
+    "almond",
+    "cinnamon",
+    "hazelnut",
+    "jasmine",
+    "clove",
+    "raspberry"
+  ],
+  "R0313": [
+    "honey",
+    "raspberry",
+    "lemon",
+    "blackcurrant",
+    "dark_chocolate",
+    "toasted",
+    "cinnamon"
+  ],
+  "R0314": [
+    "honey",
+    "orange",
+    "clove",
+    "caramel",
+    "jasmine"
+  ],
+  "R0315": [
+    "blackcurrant",
+    "rose",
+    "raspberry"
+  ],
+  "R0316": [
+    "almond",
+    "hazelnut",
+    "lemon",
+    "orange",
+    "blackcurrant",
+    "blackcurrant",
+    "raspberry",
+    "caramel"
+  ],
+  "R0317": [
+    "almond",
+    "almond",
+    "honey",
+    "caramel",
+    "blackcurrant",
+    "pineapple",
+    "jasmine",
+    "cinnamon"
+  ],
+  "R0318": [
+    "mango",
+    "mango",
+    "blackcurrant",
+    "clove",
+    "rose",
+    "dark_chocolate",
+    "dark_chocolate",
+    "jasmine",
+    "honey"
+  ],
+  "R0319": [
+    "raspberry",
+    "raspberry",
+    "lemon",
+    "jasmine",
+    "dark_chocolate"
+  ],
+  "R0320": [
+    "caramel",
+    "raspberry",
+    "jasmine",
+    "pineapple",
+    "clove",
+    "clove",
+    "orange",
+    "rose"
+  ],
+  "R0321": [
+    "honey",
+    "lemon",
+    "jasmine",
+    "jasmine",
+    "raspberry",
+    "raspberry",
+    "rose"
+  ],
+  "R0322": [
+    "raspberry",
+    "jasmine",
+    "toasted"
+  ],
+  "R0323": [
+    "honey",
+    "dark_chocolate",
+    "dark_chocolate",
+    "blackcurrant",
+    "almond",
+    "clove",
+    "toasted",
+    "orange"
+  ],
+  "R0324": [
+    "caramel",
+    "raspberry",
+    "orange",
+    "almond",
+    "honey",
+    "lemon",
+    "lemon"
+  ],
+  "R0325": [
+    "cinnamon",
+    "mango",
+    "dark_chocolate",
+    "honey",
+    "orange",
+    "orange"
+  ],
+  "R0326": [
+    "toasted",
+    "honey",
+    "jasmine",
+    "orange"
+  ],
+  "R0327": [
+    "caramel",
+    "blackcurrant",
+    "orange",
+    "lemon",
+    "toasted"
+  ],
+  "R0328": [
+    "hazelnut",
+    "caramel",
+    "mango",
+    "mango",
+    "jasmine",
+    "rose",
+    "dark_chocolate"
+  ],
+  "R0329": [
+    "toasted",
+    "dark_chocolate",
+    "pineapple",
+    "raspberry",
+    "lemon",
+    "lemon",
+    "clove",
+    "blackcurrant"
+  ],
+  "R0330": [
+    "orange",
+    "mango",
+    "toasted",
+    "pineapple",
+    "lemon"
+  ],
+  "R0331": [
+    "almond",
+    "lemon",
+    "caramel"
+  ],
+  "R0332": [
+    "hazelnut",
+    "dark_chocolate",
+    "mango",
+    "caramel"
+  ],
+  "R0333": [
+    "blackcurrant",
+    "blackcurrant",
+    "cinnamon",
+    "cinnamon",
+    "jasmine",
+    "jasmine",
+    "rose"
+  ],
+  "R0334": [
+    "toasted",
+    "orange",
+    "jasmine"
+  ],
+  "R0335": [
+    "orange",
+    "orange",
+    "jasmine",
+    "raspberry",
+    "honey",
+    "cinnamon"
+  ],
+  "R0336": [
+    "almond",
+    "mango",
+    "toasted",
+    "blackcurrant"
+  ],
+  "R0337": [
+    "orange",
+    "dark_chocolate",
+    "dark_chocolate",
+    "caramel",
+    "toasted"
+  ],
+  "R0338": [
+    "hazelnut",
+    "caramel",
+    "honey"
+  ],
+  "R0339": [
+    "dark_chocolate",
+    "toasted",
+    "toasted",
+    "blackcurrant",
+    "pineapple",
+    "pineapple",
+    "raspberry",
+    "cinnamon",
+    "honey",
+    "honey"
+  ],
+  "R0340": [
+    "jasmine",
+    "blackcurrant",
+    "dark_chocolate",
+    "almond",
+    "honey",
+    "raspberry"
+  ],
+  "R0341": [
+    "honey",
+    "orange",
+    "clove",
+    "almond"
+  ],
+  "R0342": [
+    "mango",
+    "pineapple",
+    "caramel",
+    "cinnamon",
+    "blackcurrant",
+    "hazelnut",
+    "toasted",
+    "toasted"
+  ],
+  "R0343": [
+    "honey",
+    "cinnamon",
+    "raspberry",
+    "pineapple",
+    "mango",
+    "almond"
+  ],
+  "R0344": [
+    "honey",
+    "pineapple",
+    "jasmine",
+    "mango",
+    "orange",
+    "cinnamon",
+    "lemon"
+  ],
+  "R0345": [
+    "mango",
+    "cinnamon",
+    "jasmine",
+    "honey",
+    "honey",
+    "clove",
+    "dark_chocolate"
+  ],
+  "R0346": [
+    "orange",
+    "rose",
+    "toasted",
+    "orange"
+  ],
+  "R0347": [
+    "blackcurrant",
+    "blackcurrant",
+    "dark_chocolate",
+    "hazelnut",
+    "rose",
+    "clove",
+    "pineapple"
+  ],
+  "R0348": [
+    "mango",
+    "lemon",
+    "lemon",
+    "cinnamon",
+    "orange",
+    "blackcurrant",
+    "raspberry",
+    "pineapple",
+    "orange"
+  ],
+  "R0349": [
+    "pineapple",
+    "mango",
+    "rose",
+    "jasmine",
+    "jasmine",
+    "almond"
+  ],
+  "R0350": [
+    "clove",
+    "mango",
+    "caramel",
+    "toasted",
+    "raspberry"
+  ],
+  "R0351": [
+    "hazelnut",
+    "almond",
+    "honey",
+    "caramel"
+  ],
+  "R0352": [
+    "raspberry",
+    "raspberry",
+    "honey",
+    "hazelnut",
+    "almond",
+    "clove",
+    "cinnamon"
+  ],
+  "R0353": [
+    "cinnamon",
+    "orange",
+    "raspberry",
+    "caramel",
+    "almond",
+    "mango",
+    "blackcurrant"
+  ],
+  "R0354": [
+    "clove",
+    "cinnamon",
+    "orange"
+  ],
+  "R0355": [
+    "orange",
+    "blackcurrant",
+    "dark_chocolate",
+    "lemon"
+  ],
+  "R0356": [
+    "jasmine",
+    "honey",
+    "honey",
+    "almond",
+    "mango"
+  ],
+  "R0357": [
+    "honey",
+    "orange",
+    "orange",
+    "mango"
+  ],
+  "R0358": [
+    "lemon",
+    "honey",
+    "jasmine",
+    "hazelnut",
+    "clove",
+    "pineapple",
+    "pineapple"
+  ],
+  "R0359": [
+    "blackcurrant",
+    "rose",
+    "clove",
+    "mango",
+    "hazelnut"
+  ],
+  "R0360": [
+    "lemon",
+    "caramel",
+    "caramel",
+    "mango",
+    "mango",
+    "almond",
+    "jasmine",
+    "blackcurrant",
+    "blackcurrant",
+    "clove"
+  ],
+  "R0361": [
+    "pineapple",
+    "cinnamon",
+    "honey"
+  ],
+  "R0362": [
+    "caramel",
+    "raspberry",
+    "toasted",
+    "cinnamon",
+    "mango",
+    "pineapple",
+    "jasmine"
+  ],
+  "R0363": [
+    "orange",
+    "mango",
+    "hazelnut",
+    "cinnamon",
+    "honey",
+    "lemon"
+  ],
+  "R0364": [
+    "almond",
+    "orange",
+    "orange",
+    "caramel",
+    "lemon"
+  ],
+  "R0365": [
+    "pineapple",
+    "pineapple",
+    "mango",
+    "lemon",
+    "blackcurrant",
+    "raspberry"
+  ],
+  "R0366": [
+    "rose",
+    "rose",
+    "dark_chocolate",
+    "mango",
+    "cinnamon"
+  ],
+  "R0367": [
+    "lemon",
+    "orange",
+    "toasted",
+    "clove",
+    "pineapple",
+    "dark_chocolate",
+    "almond",
+    "almond"
+  ],
+  "R0368": [
+    "lemon",
+    "raspberry",
+    "hazelnut",
+    "dark_chocolate",
+    "jasmine"
+  ],
+  "R0369": [
+    "caramel",
+    "caramel",
+    "hazelnut",
+    "raspberry"
+  ],
+  "R0370": [
+    "rose",
+    "raspberry",
+    "raspberry",
+    "clove",
+    "caramel",
+    "caramel",
+    "mango",
+    "mango",
+    "toasted",
+    "toasted"
+  ],
+  "R0371": [
+    "hazelnut",
+    "pineapple",
+    "pineapple",
+    "clove",
+    "almond",
+    "almond"
+  ],
+  "R0372": [
+    "cinnamon",
+    "toasted",
+    "jasmine",
+    "blackcurrant"
+  ],
+  "R0373": [
+    "toasted",
+    "orange",
+    "clove",
+    "clove",
+    "caramel",
+    "jasmine",
+    "jasmine",
+    "rose",
+    "honey"
+  ],
+  "R0374": [
+    "lemon",
+    "clove",
+    "toasted",
+    "orange",
+    "orange",
+    "hazelnut"
+  ],
+  "R0375": [
+    "honey",
+    "orange",
+    "caramel",
+    "hazelnut"
+  ],
+  "R0376": [
+    "almond",
+    "almond",
+    "cinnamon",
+    "lemon",
+    "rose",
+    "mango",
+    "jasmine",
+    "jasmine",
+    "caramel"
+  ],
+  "R0377": [
+    "jasmine",
+    "orange",
+    "rose",
+    "cinnamon",
+    "clove"
+  ],
+  "R0378": [
+    "caramel",
+    "blackcurrant",
+    "toasted",
+    "clove",
+    "lemon",
+    "jasmine"
+  ],
+  "R0379": [
+    "raspberry",
+    "raspberry",
+    "honey",
+    "clove",
+    "orange",
+    "orange",
+    "rose",
+    "blackcurrant",
+    "caramel"
+  ],
+  "R0380": [
+    "caramel",
+    "honey",
+    "honey",
+    "mango",
+    "mango"
+  ],
+  "R0381": [
+    "almond",
+    "dark_chocolate",
+    "orange",
+    "orange",
+    "lemon",
+    "hazelnut",
+    "rose"
+  ],
+  "R0382": [
+    "orange",
+    "orange",
+    "blackcurrant",
+    "clove",
+    "dark_chocolate",
+    "almond",
+    "hazelnut"
+  ],
+  "R0383": [
+    "honey",
+    "pineapple",
+    "dark_chocolate",
+    "caramel",
+    "almond"
+  ],
+  "R0384": [
+    "honey",
+    "toasted",
+    "toasted",
+    "blackcurrant",
+    "mango"
+  ],
+  "R0385": [
+    "cinnamon",
+    "hazelnut",
+    "blackcurrant",
+    "lemon",
+    "dark_chocolate",
+    "pineapple"
+  ],
+  "R0386": [
+    "cinnamon",
+    "mango",
+    "toasted",
+    "blackcurrant",
+    "rose",
+    "clove"
+  ],
+  "R0387": [
+    "orange",
+    "dark_chocolate",
+    "almond",
+    "almond",
+    "jasmine",
+    "jasmine",
+    "caramel"
+  ],
+  "R0388": [
+    "orange",
+    "jasmine",
+    "caramel",
+    "hazelnut"
+  ],
+  "R0389": [
+    "blackcurrant",
+    "lemon",
+    "jasmine",
+    "raspberry",
+    "caramel",
+    "hazelnut",
+    "hazelnut"
+  ],
+  "R0390": [
+    "blackcurrant",
+    "jasmine",
+    "caramel"
+  ],
+  "R0391": [
+    "toasted",
+    "rose",
+    "rose",
+    "raspberry",
+    "orange",
+    "orange"
+  ],
+  "R0392": [
+    "orange",
+    "mango",
+    "mango",
+    "blackcurrant",
+    "raspberry",
+    "caramel",
+    "toasted",
+    "almond"
+  ],
+  "R0393": [
+    "lemon",
+    "dark_chocolate",
+    "orange"
+  ],
+  "R0394": [
+    "cinnamon",
+    "dark_chocolate",
+    "hazelnut",
+    "clove",
+    "honey"
+  ],
+  "R0395": [
+    "orange",
+    "cinnamon",
+    "almond",
+    "raspberry",
+    "honey",
+    "dark_chocolate",
+    "mango",
+    "mango"
+  ],
+  "R0396": [
+    "clove",
+    "mango",
+    "mango",
+    "blackcurrant",
+    "toasted",
+    "dark_chocolate",
+    "lemon"
+  ],
+  "R0397": [
+    "mango",
+    "toasted",
+    "jasmine",
+    "honey",
+    "caramel",
+    "rose",
+    "blackcurrant"
+  ],
+  "R0398": [
+    "caramel",
+    "honey",
+    "jasmine",
+    "toasted",
+    "lemon",
+    "lemon"
+  ],
+  "R0399": [
+    "raspberry",
+    "hazelnut",
+    "toasted",
+    "cinnamon",
+    "dark_chocolate",
+    "jasmine"
+  ],
+  "R0400": [
+    "jasmine",
+    "clove",
+    "almond",
+    "toasted"
+  ],
+  "R0401": [
+    "caramel",
+    "jasmine",
+    "honey",
+    "lemon",
+    "almond"
+  ],
+  "R0402": [
+    "dark_chocolate",
+    "dark_chocolate",
+    "lemon",
+    "cinnamon",
+    "cinnamon",
+    "jasmine",
+    "orange"
+  ],
+  "R0403": [
+    "mango",
+    "hazelnut",
+    "clove"
+  ],
+  "R0404": [
+    "dark_chocolate",
+    "lemon",
+    "caramel",
+    "honey",
+    "orange",
+    "jasmine"
+  ],
+  "R0405": [
+    "pineapple",
+    "honey",
+    "lemon",
+    "lemon",
+    "hazelnut"
+  ],
+  "R0406": [
+    "mango",
+    "orange",
+    "lemon",
+    "lemon",
+    "almond",
+    "pineapple",
+    "pineapple"
+  ],
+  "R0407": [
+    "honey",
+    "toasted",
+    "dark_chocolate",
+    "mango",
+    "orange",
+    "jasmine"
+  ],
+  "R0408": [
+    "clove",
+    "clove",
+    "hazelnut",
+    "rose",
+    "toasted"
+  ],
+  "R0409": [
+    "almond",
+    "dark_chocolate",
+    "mango"
+  ],
+  "R0410": [
+    "mango",
+    "caramel",
+    "cinnamon",
+    "jasmine"
+  ],
+  "R0411": [
+    "mango",
+    "clove",
+    "almond",
+    "rose",
+    "dark_chocolate"
+  ],
+  "R0412": [
+    "caramel",
+    "caramel",
+    "honey",
+    "almond",
+    "orange",
+    "pineapple",
+    "hazelnut"
+  ],
+  "R0413": [
+    "cinnamon",
+    "toasted",
+    "rose",
+    "honey",
+    "raspberry"
+  ],
+  "R0414": [
+    "jasmine",
+    "dark_chocolate",
+    "honey",
+    "toasted",
+    "mango",
+    "blackcurrant"
+  ],
+  "R0415": [
+    "clove",
+    "caramel",
+    "raspberry",
+    "hazelnut",
+    "honey",
+    "pineapple"
+  ],
+  "R0416": [
+    "mango",
+    "toasted",
+    "hazelnut",
+    "cinnamon"
+  ],
+  "R0417": [
+    "dark_chocolate",
+    "dark_chocolate",
+    "clove",
+    "hazelnut",
+    "cinnamon",
+    "cinnamon"
+  ],
+  "R0418": [
+    "caramel",
+    "caramel",
+    "blackcurrant",
+    "orange",
+    "cinnamon",
+    "lemon",
+    "lemon"
+  ],
+  "R0419": [
+    "clove",
+    "orange",
+    "honey",
+    "mango",
+    "mango",
+    "pineapple",
+    "jasmine",
+    "jasmine"
+  ],
+  "R0420": [
+    "cinnamon",
+    "cinnamon",
+    "raspberry",
+    "mango",
+    "jasmine",
+    "honey",
+    "orange",
+    "orange",
+    "caramel",
+    "caramel"
+  ],
+  "R0421": [
+    "pineapple",
+    "caramel",
+    "orange",
+    "toasted",
+    "clove",
+    "almond",
+    "hazelnut"
+  ],
+  "R0422": [
+    "blackcurrant",
+    "pineapple",
+    "almond",
+    "raspberry",
+    "honey",
+    "honey",
+    "toasted"
+  ],
+  "R0423": [
+    "cinnamon",
+    "raspberry",
+    "hazelnut",
+    "toasted",
+    "clove"
+  ],
+  "R0424": [
+    "blackcurrant",
+    "clove",
+    "clove",
+    "rose"
+  ],
+  "R0425": [
+    "raspberry",
+    "hazelnut",
+    "clove",
+    "lemon",
+    "jasmine",
+    "caramel",
+    "rose"
+  ],
+  "R0426": [
+    "mango",
+    "mango",
+    "toasted",
+    "jasmine"
+  ],
+  "R0427": [
+    "clove",
+    "clove",
+    "lemon",
+    "raspberry",
+    "orange",
+    "orange"
+  ],
+  "R0428": [
+    "mango",
+    "jasmine",
+    "blackcurrant",
+    "honey",
+    "pineapple",
+    "hazelnut"
+  ],
+  "R0429": [
+    "clove",
+    "caramel",
+    "mango",
+    "dark_chocolate",
+    "pineapple"
+  ],
+  "R0430": [
+    "honey",
+    "caramel",
+    "jasmine",
+    "clove",
+    "blackcurrant"
+  ],
+  "R0431": [
+    "dark_chocolate",
+    "almond",
+    "raspberry",
+    "blackcurrant",
+    "orange",
+    "honey",
+    "honey",
+    "hazelnut"
+  ],
+  "R0432": [
+    "caramel",
+    "toasted",
+    "clove",
+    "almond",
+    "hazelnut",
+    "cinnamon",
+    "honey"
+  ],
+  "R0433": [
+    "rose",
+    "almond",
+    "raspberry",
+    "toasted"
+  ],
+  "R0434": [
+    "almond",
+    "cinnamon",
+    "honey",
+    "orange",
+    "caramel"
+  ],
+  "R0435": [
+    "blackcurrant",
+    "almond",
+    "orange",
+    "cinnamon",
+    "raspberry",
+    "caramel"
+  ],
+  "R0436": [
+    "clove",
+    "honey",
+    "blackcurrant",
+    "cinnamon",
+    "cinnamon",
+    "toasted",
+    "raspberry",
+    "orange",
+    "orange"
+  ],
+  "R0437": [
+    "raspberry",
+    "clove",
+    "clove",
+    "pineapple",
+    "mango",
+    "honey",
+    "rose"
+  ],
+  "R0438": [
+    "cinnamon",
+    "cinnamon",
+    "raspberry",
+    "clove",
+    "pineapple",
+    "caramel"
+  ],
+  "R0439": [
+    "raspberry",
+    "almond",
+    "dark_chocolate",
+    "blackcurrant",
+    "blackcurrant"
+  ],
+  "R0440": [
+    "jasmine",
+    "lemon",
+    "caramel",
+    "blackcurrant"
+  ],
+  "R0441": [
+    "cinnamon",
+    "honey",
+    "lemon"
+  ],
+  "R0442": [
+    "caramel",
+    "mango",
+    "honey",
+    "lemon"
+  ],
+  "R0443": [
+    "clove",
+    "raspberry",
+    "lemon",
+    "toasted",
+    "honey",
+    "blackcurrant",
+    "dark_chocolate"
+  ],
+  "R0444": [
+    "jasmine",
+    "honey",
+    "hazelnut"
+  ],
+  "R0445": [
+    "mango",
+    "pineapple",
+    "almond",
+    "caramel",
+    "caramel"
+  ],
+  "R0446": [
+    "toasted",
+    "clove",
+    "lemon"
+  ],
+  "R0447": [
+    "toasted",
+    "almond",
+    "lemon"
+  ],
+  "R0448": [
+    "toasted",
+    "caramel",
+    "almond",
+    "raspberry",
+    "jasmine",
+    "rose"
+  ],
+  "R0449": [
+    "pineapple",
+    "toasted",
+    "orange",
+    "lemon",
+    "mango",
+    "caramel",
+    "caramel"
+  ],
+  "R0450": [
+    "pineapple",
+    "pineapple",
+    "mango",
+    "almond",
+    "cinnamon"
+  ],
+  "R0451": [
+    "hazelnut",
+    "hazelnut",
+    "clove",
+    "lemon",
+    "raspberry",
+    "cinnamon",
+    "almond",
+    "almond"
+  ],
+  "R0452": [
+    "honey",
+    "hazelnut",
+    "caramel",
+    "orange",
+    "orange",
+    "blackcurrant",
+    "lemon",
+    "mango"
+  ],
+  "R0453": [
+    "raspberry",
+    "rose",
+    "honey",
+    "clove",
+    "blackcurrant",
+    "caramel"
+  ],
+  "R0454": [
+    "pineapple",
+    "clove",
+    "toasted",
+    "lemon",
+    "mango",
+    "dark_chocolate"
+  ],
+  "R0455": [
+    "almond",
+    "honey",
+    "mango",
+    "caramel"
+  ],
+  "R0456": [
+    "pineapple",
+    "cinnamon",
+    "cinnamon",
+    "orange",
+    "lemon",
+    "rose"
+  ],
+  "R0457": [
+    "clove",
+    "caramel",
+    "blackcurrant",
+    "cinnamon",
+    "hazelnut",
+    "jasmine",
+    "jasmine",
+    "mango"
+  ],
+  "R0458": [
+    "jasmine",
+    "pineapple",
+    "raspberry",
+    "raspberry"
+  ],
+  "R0459": [
+    "raspberry",
+    "orange",
+    "blackcurrant",
+    "dark_chocolate"
+  ],
+  "R0460": [
+    "almond",
+    "mango",
+    "toasted",
+    "jasmine",
+    "raspberry",
+    "clove",
+    "honey",
+    "honey"
+  ],
+  "R0461": [
+    "mango",
+    "lemon",
+    "caramel",
+    "raspberry",
+    "orange",
+    "toasted",
+    "toasted"
+  ],
+  "R0462": [
+    "blackcurrant",
+    "caramel",
+    "raspberry",
+    "orange",
+    "orange",
+    "toasted"
+  ],
+  "R0463": [
+    "hazelnut",
+    "mango",
+    "pineapple",
+    "pineapple",
+    "dark_chocolate",
+    "lemon",
+    "toasted",
+    "cinnamon"
+  ],
+  "R0464": [
+    "pineapple",
+    "pineapple",
+    "raspberry",
+    "clove",
+    "cinnamon",
+    "honey",
+    "rose"
+  ],
+  "R0465": [
+    "lemon",
+    "blackcurrant",
+    "raspberry",
+    "jasmine",
+    "caramel",
+    "toasted",
+    "hazelnut"
+  ],
+  "R0466": [
+    "cinnamon",
+    "hazelnut",
+    "almond"
+  ],
+  "R0467": [
+    "orange",
+    "caramel",
+    "jasmine",
+    "hazelnut"
+  ],
+  "R0468": [
+    "toasted",
+    "honey",
+    "mango",
+    "raspberry"
+  ],
+  "R0469": [
+    "raspberry",
+    "raspberry",
+    "toasted",
+    "mango",
+    "honey",
+    "dark_chocolate",
+    "almond"
+  ],
+  "R0470": [
+    "orange",
+    "almond",
+    "honey",
+    "lemon",
+    "mango",
+    "raspberry",
+    "caramel"
+  ],
+  "R0471": [
+    "almond",
+    "mango",
+    "orange"
+  ],
+  "R0472": [
+    "blackcurrant",
+    "almond",
+    "jasmine"
+  ],
+  "R0473": [
+    "mango",
+    "toasted",
+    "hazelnut",
+    "honey",
+    "honey",
+    "orange",
+    "orange",
+    "jasmine",
+    "pineapple",
+    "orange"
+  ],
+  "R0474": [
+    "caramel",
+    "pineapple",
+    "pineapple",
+    "orange",
+    "raspberry",
+    "raspberry",
+    "honey",
+    "honey",
+    "blackcurrant",
+    "clove"
+  ],
+  "R0475": [
+    "lemon",
+    "blackcurrant",
+    "blackcurrant",
+    "raspberry",
+    "jasmine",
+    "almond",
+    "dark_chocolate",
+    "caramel"
+  ],
+  "R0476": [
+    "honey",
+    "pineapple",
+    "pineapple",
+    "cinnamon",
+    "cinnamon",
+    "orange"
+  ],
+  "R0477": [
+    "caramel",
+    "honey",
+    "jasmine",
+    "blackcurrant"
+  ],
+  "R0478": [
+    "mango",
+    "honey",
+    "cinnamon",
+    "cinnamon",
+    "rose",
+    "almond",
+    "dark_chocolate"
+  ],
+  "R0479": [
+    "dark_chocolate",
+    "lemon",
+    "jasmine",
+    "jasmine",
+    "orange",
+    "raspberry"
+  ],
+  "R0480": [
+    "honey",
+    "caramel",
+    "rose",
+    "lemon"
+  ],
+  "R0481": [
+    "lemon",
+    "lemon",
+    "dark_chocolate",
+    "clove",
+    "raspberry",
+    "raspberry",
+    "hazelnut"
+  ],
+  "R0482": [
+    "clove",
+    "dark_chocolate",
+    "blackcurrant",
+    "hazelnut"
+  ],
+  "R0483": [
+    "mango",
+    "lemon",
+    "honey",
+    "orange",
+    "caramel"
+  ],
+  "R0484": [
+    "almond",
+    "honey",
+    "toasted",
+    "mango",
+    "lemon",
+    "hazelnut",
+    "orange"
+  ],
+  "R0485": [
+    "caramel",
+    "lemon",
+    "mango",
+    "mango",
+    "pineapple"
+  ],
+  "R0486": [
+    "pineapple",
+    "hazelnut",
+    "dark_chocolate",
+    "dark_chocolate",
+    "mango"
+  ],
+  "R0487": [
+    "orange",
+    "lemon",
+    "hazelnut"
+  ],
+  "R0488": [
+    "almond",
+    "pineapple",
+    "hazelnut"
+  ],
+  "R0489": [
+    "raspberry",
+    "lemon",
+    "caramel",
+    "honey",
+    "honey",
+    "clove",
+    "clove",
+    "mango",
+    "almond"
+  ],
+  "R0490": [
+    "clove",
+    "pineapple",
+    "raspberry",
+    "mango",
+    "orange"
+  ],
+  "R0491": [
+    "almond",
+    "dark_chocolate",
+    "dark_chocolate",
+    "honey",
+    "orange",
+    "orange",
+    "caramel",
+    "lemon",
+    "lemon",
+    "mango"
+  ],
+  "R0492": [
+    "caramel",
+    "toasted",
+    "hazelnut",
+    "raspberry",
+    "jasmine"
+  ],
+  "R0493": [
+    "lemon",
+    "rose",
+    "jasmine",
+    "toasted",
+    "cinnamon",
+    "orange"
+  ],
+  "R0494": [
+    "toasted",
+    "rose",
+    "dark_chocolate",
+    "clove"
+  ],
+  "R0495": [
+    "caramel",
+    "clove",
+    "almond"
+  ],
+  "R0496": [
+    "jasmine",
+    "raspberry",
+    "almond",
+    "caramel",
+    "toasted"
+  ],
+  "R0497": [
+    "lemon",
+    "jasmine",
+    "mango",
+    "cinnamon"
+  ],
+  "R0498": [
+    "honey",
+    "jasmine",
+    "mango",
+    "lemon",
+    "rose",
+    "jasmine"
+  ],
+  "R0499": [
+    "dark_chocolate",
+    "pineapple",
+    "toasted",
+    "raspberry",
+    "almond",
+    "hazelnut",
+    "mango"
+  ],
+  "R0500": [
+    "honey",
+    "jasmine",
+    "rose"
+  ],
+  "R0501": [
+    "lemon",
+    "lemon",
+    "orange",
+    "blackcurrant",
+    "mango"
+  ],
+  "R0502": [
+    "blackcurrant",
+    "hazelnut",
+    "dark_chocolate",
+    "rose",
+    "raspberry"
+  ],
+  "R0503": [
+    "pineapple",
+    "jasmine",
+    "cinnamon"
+  ],
+  "R0504": [
+    "clove",
+    "caramel",
+    "hazelnut",
+    "orange",
+    "dark_chocolate",
+    "almond"
+  ],
+  "R0505": [
+    "hazelnut",
+    "mango",
+    "cinnamon"
+  ],
+  "R0506": [
+    "pineapple",
+    "cinnamon",
+    "cinnamon",
+    "jasmine",
+    "almond",
+    "clove",
+    "honey",
+    "blackcurrant"
+  ],
+  "R0507": [
+    "honey",
+    "toasted",
+    "almond",
+    "almond",
+    "jasmine"
+  ],
+  "R0508": [
+    "hazelnut",
+    "mango",
+    "toasted",
+    "honey",
+    "pineapple",
+    "caramel",
+    "jasmine"
+  ],
+  "R0509": [
+    "jasmine",
+    "almond",
+    "rose",
+    "honey",
+    "orange"
+  ],
+  "R0510": [
+    "blackcurrant",
+    "honey",
+    "lemon",
+    "lemon",
+    "clove",
+    "rose",
+    "orange",
+    "almond"
+  ],
+  "R0511": [
+    "honey",
+    "mango",
+    "caramel",
+    "caramel",
+    "pineapple"
+  ],
+  "R0512": [
+    "pineapple",
+    "clove",
+    "hazelnut",
+    "hazelnut",
+    "toasted",
+    "mango",
+    "almond",
+    "almond",
+    "honey"
+  ],
+  "R0513": [
+    "almond",
+    "clove",
+    "lemon"
+  ],
+  "R0514": [
+    "mango",
+    "jasmine",
+    "clove"
+  ],
+  "R0515": [
+    "raspberry",
+    "dark_chocolate",
+    "hazelnut"
+  ],
+  "R0516": [
+    "raspberry",
+    "clove",
+    "rose",
+    "orange",
+    "caramel",
+    "blackcurrant",
+    "mango"
+  ],
+  "R0517": [
+    "caramel",
+    "caramel",
+    "toasted",
+    "almond",
+    "clove",
+    "honey"
+  ],
+  "R0518": [
+    "lemon",
+    "honey",
+    "orange",
+    "cinnamon",
+    "cinnamon",
+    "pineapple"
+  ],
+  "R0519": [
+    "dark_chocolate",
+    "dark_chocolate",
+    "raspberry",
+    "orange",
+    "toasted",
+    "almond"
+  ],
+  "R0520": [
+    "cinnamon",
+    "rose",
+    "orange",
+    "almond",
+    "clove",
+    "lemon",
+    "pineapple"
+  ],
+  "R0521": [
+    "orange",
+    "mango",
+    "dark_chocolate",
+    "toasted",
+    "rose",
+    "lemon",
+    "caramel"
+  ],
+  "R0522": [
+    "toasted",
+    "clove",
+    "jasmine",
+    "rose",
+    "rose"
+  ],
+  "R0523": [
+    "mango",
+    "almond",
+    "toasted",
+    "blackcurrant",
+    "honey"
+  ],
+  "R0524": [
+    "honey",
+    "honey",
+    "mango",
+    "blackcurrant",
+    "blackcurrant",
+    "pineapple",
+    "orange",
+    "lemon",
+    "toasted"
+  ],
+  "R0525": [
+    "hazelnut",
+    "pineapple",
+    "cinnamon",
+    "cinnamon",
+    "raspberry"
+  ],
+  "R0526": [
+    "cinnamon",
+    "rose",
+    "honey",
+    "pineapple",
+    "orange",
+    "hazelnut"
+  ],
+  "R0527": [
+    "mango",
+    "jasmine",
+    "blackcurrant",
+    "dark_chocolate"
+  ],
+  "R0528": [
+    "pineapple",
+    "clove",
+    "cinnamon",
+    "mango"
+  ],
+  "R0529": [
+    "jasmine",
+    "pineapple",
+    "almond",
+    "dark_chocolate",
+    "raspberry"
+  ],
+  "R0530": [
+    "pineapple",
+    "honey",
+    "toasted",
+    "orange",
+    "mango",
+    "dark_chocolate",
+    "clove"
+  ],
+  "R0531": [
+    "clove",
+    "caramel",
+    "raspberry"
+  ],
+  "R0532": [
+    "mango",
+    "caramel",
+    "almond",
+    "almond"
+  ],
+  "R0533": [
+    "orange",
+    "rose",
+    "almond",
+    "caramel"
+  ],
+  "R0534": [
+    "raspberry",
+    "orange",
+    "jasmine"
+  ],
+  "R0535": [
+    "lemon",
+    "honey",
+    "caramel",
+    "almond",
+    "mango",
+    "hazelnut",
+    "toasted"
+  ],
+  "R0536": [
+    "toasted",
+    "rose",
+    "rose",
+    "almond",
+    "jasmine",
+    "orange",
+    "pineapple",
+    "caramel"
+  ],
+  "R0537": [
+    "honey",
+    "cinnamon",
+    "raspberry",
+    "pineapple"
+  ],
+  "R0538": [
+    "rose",
+    "hazelnut",
+    "toasted",
+    "almond",
+    "dark_chocolate"
+  ],
+  "R0539": [
+    "raspberry",
+    "almond",
+    "jasmine",
+    "toasted",
+    "blackcurrant",
+    "mango",
+    "honey"
+  ],
+  "R0540": [
+    "lemon",
+    "blackcurrant",
+    "pineapple",
+    "almond",
+    "honey",
+    "honey",
+    "caramel"
+  ],
+  "R0541": [
+    "lemon",
+    "honey",
+    "toasted",
+    "dark_chocolate",
+    "pineapple",
+    "blackcurrant"
+  ],
+  "R0542": [
+    "toasted",
+    "lemon",
+    "almond",
+    "dark_chocolate",
+    "pineapple"
+  ],
+  "R0543": [
+    "caramel",
+    "honey",
+    "honey",
+    "clove",
+    "toasted",
+    "toasted",
+    "hazelnut"
+  ],
+  "R0544": [
+    "orange",
+    "jasmine",
+    "pineapple",
+    "honey",
+    "honey",
+    "hazelnut",
+    "hazelnut",
+    "lemon",
+    "cinnamon"
+  ],
+  "R0545": [
+    "rose",
+    "clove",
+    "jasmine",
+    "dark_chocolate",
+    "dark_chocolate"
+  ],
+  "R0546": [
+    "raspberry",
+    "hazelnut",
+    "toasted",
+    "clove"
+  ],
+  "R0547": [
+    "blackcurrant",
+    "cinnamon",
+    "jasmine",
+    "dark_chocolate"
+  ],
+  "R0548": [
+    "orange",
+    "pineapple",
+    "honey"
+  ],
+  "R0549": [
+    "jasmine",
+    "orange",
+    "honey",
+    "dark_chocolate",
+    "cinnamon",
+    "cinnamon",
+    "toasted"
+  ],
+  "R0550": [
+    "honey",
+    "blackcurrant",
+    "hazelnut",
+    "hazelnut"
+  ],
+  "R0551": [
+    "raspberry",
+    "honey",
+    "honey",
+    "clove",
+    "jasmine",
+    "caramel",
+    "caramel"
+  ],
+  "R0552": [
+    "hazelnut",
+    "rose",
+    "jasmine",
+    "almond"
+  ],
+  "R0553": [
+    "almond",
+    "caramel",
+    "mango",
+    "toasted",
+    "toasted",
+    "raspberry",
+    "hazelnut"
+  ],
+  "R0554": [
+    "toasted",
+    "blackcurrant",
+    "hazelnut",
+    "cinnamon",
+    "clove",
+    "mango",
+    "mango"
+  ],
+  "R0555": [
+    "blackcurrant",
+    "almond",
+    "pineapple",
+    "raspberry"
+  ],
+  "R0556": [
+    "almond",
+    "honey",
+    "blackcurrant",
+    "hazelnut"
+  ],
+  "R0557": [
+    "jasmine",
+    "orange",
+    "lemon",
+    "lemon",
+    "caramel",
+    "rose"
+  ],
+  "R0558": [
+    "hazelnut",
+    "hazelnut",
+    "jasmine",
+    "orange",
+    "caramel"
+  ],
+  "R0559": [
+    "cinnamon",
+    "toasted",
+    "almond",
+    "mango"
+  ],
+  "R0560": [
+    "toasted",
+    "lemon",
+    "caramel",
+    "mango",
+    "mango",
+    "jasmine",
+    "jasmine"
+  ],
+  "R0561": [
+    "caramel",
+    "orange",
+    "orange",
+    "raspberry",
+    "lemon",
+    "almond",
+    "rose"
+  ],
+  "R0562": [
+    "honey",
+    "honey",
+    "cinnamon",
+    "cinnamon",
+    "caramel"
+  ],
+  "R0563": [
+    "lemon",
+    "raspberry",
+    "raspberry",
+    "dark_chocolate"
+  ],
+  "R0564": [
+    "almond",
+    "clove",
+    "lemon",
+    "lemon"
+  ],
+  "R0565": [
+    "hazelnut",
+    "lemon",
+    "pineapple",
+    "raspberry"
+  ],
+  "R0566": [
+    "mango",
+    "jasmine",
+    "honey",
+    "clove",
+    "rose",
+    "rose",
+    "blackcurrant"
+  ],
+  "R0567": [
+    "orange",
+    "honey",
+    "toasted",
+    "lemon",
+    "cinnamon"
+  ],
+  "R0568": [
+    "hazelnut",
+    "dark_chocolate",
+    "cinnamon",
+    "toasted",
+    "orange"
+  ],
+  "R0569": [
+    "pineapple",
+    "toasted",
+    "lemon",
+    "almond"
+  ],
+  "R0570": [
+    "mango",
+    "almond",
+    "orange"
+  ],
+  "R0571": [
+    "rose",
+    "lemon",
+    "clove"
+  ],
+  "R0572": [
+    "toasted",
+    "dark_chocolate",
+    "pineapple",
+    "pineapple",
+    "hazelnut",
+    "almond",
+    "mango",
+    "cinnamon"
+  ],
+  "R0573": [
+    "pineapple",
+    "pineapple",
+    "jasmine",
+    "dark_chocolate",
+    "lemon"
+  ],
+  "R0574": [
+    "pineapple",
+    "jasmine",
+    "hazelnut",
+    "hazelnut",
+    "dark_chocolate",
+    "lemon"
+  ],
+  "R0575": [
+    "blackcurrant",
+    "almond",
+    "almond",
+    "clove",
+    "hazelnut",
+    "pineapple"
+  ],
+  "R0576": [
+    "jasmine",
+    "raspberry",
+    "lemon",
+    "lemon",
+    "almond",
+    "hazelnut"
+  ],
+  "R0577": [
+    "rose",
+    "caramel",
+    "honey",
+    "lemon",
+    "hazelnut",
+    "clove",
+    "orange"
+  ],
+  "R0578": [
+    "pineapple",
+    "hazelnut",
+    "cinnamon",
+    "honey",
+    "caramel",
+    "mango"
+  ],
+  "R0579": [
+    "raspberry",
+    "clove",
+    "almond"
+  ],
+  "R0580": [
+    "caramel",
+    "dark_chocolate",
+    "pineapple",
+    "almond",
+    "rose"
+  ],
+  "R0581": [
+    "blackcurrant",
+    "mango",
+    "mango",
+    "caramel",
+    "orange",
+    "dark_chocolate"
+  ],
+  "R0582": [
+    "dark_chocolate",
+    "toasted",
+    "toasted",
+    "honey",
+    "cinnamon",
+    "orange",
+    "orange"
+  ],
+  "R0583": [
+    "rose",
+    "lemon",
+    "clove",
+    "caramel",
+    "orange",
+    "orange",
+    "toasted"
+  ],
+  "R0584": [
+    "pineapple",
+    "rose",
+    "orange",
+    "lemon"
+  ],
+  "R0585": [
+    "mango",
+    "lemon",
+    "raspberry"
+  ],
+  "R0586": [
+    "jasmine",
+    "pineapple",
+    "dark_chocolate",
+    "blackcurrant",
+    "orange",
+    "caramel",
+    "honey"
+  ],
+  "R0587": [
+    "jasmine",
+    "blackcurrant",
+    "dark_chocolate",
+    "rose",
+    "orange",
+    "lemon",
+    "honey"
+  ],
+  "R0588": [
+    "dark_chocolate",
+    "mango",
+    "cinnamon",
+    "raspberry",
+    "pineapple"
+  ],
+  "R0589": [
+    "raspberry",
+    "pineapple",
+    "honey",
+    "jasmine"
+  ],
+  "R0590": [
+    "orange",
+    "almond",
+    "mango"
+  ],
+  "R0591": [
+    "jasmine",
+    "pineapple",
+    "hazelnut",
+    "honey",
+    "mango",
+    "mango",
+    "almond"
+  ],
+  "R0592": [
+    "jasmine",
+    "raspberry",
+    "toasted"
+  ],
+  "R0593": [
+    "caramel",
+    "raspberry",
+    "toasted",
+    "clove",
+    "orange",
+    "hazelnut",
+    "blackcurrant"
+  ],
+  "R0594": [
+    "almond",
+    "mango",
+    "cinnamon",
+    "blackcurrant",
+    "blackcurrant"
+  ],
+  "R0595": [
+    "clove",
+    "clove",
+    "toasted",
+    "almond",
+    "dark_chocolate"
+  ],
+  "R0596": [
+    "pineapple",
+    "rose",
+    "mango",
+    "honey",
+    "lemon",
+    "blackcurrant",
+    "toasted",
+    "toasted"
+  ],
+  "R0597": [
+    "clove",
+    "honey",
+    "cinnamon",
+    "raspberry",
+    "orange"
+  ],
+  "R0598": [
+    "honey",
+    "almond",
+    "caramel",
+    "jasmine",
+    "toasted"
+  ],
+  "R0599": [
+    "almond",
+    "almond",
+    "pineapple",
+    "rose",
+    "rose",
+    "rose"
+  ],
+  "R0600": [
+    "rose",
+    "rose",
+    "orange",
+    "dark_chocolate",
+    "honey",
+    "lemon",
+    "orange"
+  ],
+  "R0601": [
+    "orange",
+    "orange",
+    "toasted",
+    "lemon",
+    "hazelnut",
+    "cinnamon"
+  ],
+  "R0602": [
+    "cinnamon",
+    "honey",
+    "toasted",
+    "lemon",
+    "dark_chocolate",
+    "dark_chocolate",
+    "caramel",
+    "caramel",
+    "almond"
+  ],
+  "R0603": [
+    "orange",
+    "pineapple",
+    "mango",
+    "raspberry",
+    "raspberry",
+    "caramel"
+  ],
+  "R0604": [
+    "raspberry",
+    "raspberry",
+    "blackcurrant",
+    "orange",
+    "rose"
+  ],
+  "R0605": [
+    "orange",
+    "orange",
+    "mango",
+    "pineapple",
+    "almond",
+    "caramel"
+  ],
+  "R0606": [
+    "jasmine",
+    "almond",
+    "blackcurrant",
+    "toasted"
+  ],
+  "R0607": [
+    "lemon",
+    "lemon",
+    "rose",
+    "orange",
+    "almond",
+    "honey",
+    "raspberry",
+    "blackcurrant"
+  ],
+  "R0608": [
+    "hazelnut",
+    "almond",
+    "almond",
+    "blackcurrant",
+    "blackcurrant",
+    "mango",
+    "mango",
+    "raspberry"
+  ],
+  "R0609": [
+    "toasted",
+    "almond",
+    "clove",
+    "mango"
+  ],
+  "R0610": [
+    "raspberry",
+    "mango",
+    "blackcurrant",
+    "blackcurrant",
+    "clove",
+    "cinnamon",
+    "hazelnut",
+    "rose"
+  ],
+  "R0611": [
+    "mango",
+    "almond",
+    "almond",
+    "hazelnut",
+    "rose",
+    "rose",
+    "caramel",
+    "cinnamon"
+  ],
+  "R0612": [
+    "almond",
+    "pineapple",
+    "pineapple",
+    "orange",
+    "clove"
+  ],
+  "R0613": [
+    "jasmine",
+    "toasted",
+    "rose",
+    "honey"
+  ],
+  "R0614": [
+    "cinnamon",
+    "cinnamon",
+    "blackcurrant",
+    "raspberry",
+    "orange",
+    "dark_chocolate"
+  ],
+  "R0615": [
+    "honey",
+    "honey",
+    "caramel",
+    "hazelnut",
+    "jasmine",
+    "rose",
+    "rose"
+  ],
+  "R0616": [
+    "lemon",
+    "pineapple",
+    "orange",
+    "blackcurrant",
+    "mango",
+    "almond",
+    "clove"
+  ],
+  "R0617": [
+    "jasmine",
+    "clove",
+    "orange",
+    "raspberry",
+    "blackcurrant",
+    "blackcurrant"
+  ],
+  "R0618": [
+    "almond",
+    "cinnamon",
+    "hazelnut",
+    "blackcurrant",
+    "blackcurrant"
+  ],
+  "R0619": [
+    "raspberry",
+    "lemon",
+    "clove",
+    "clove",
+    "rose",
+    "hazelnut",
+    "honey",
+    "honey",
+    "orange"
+  ],
+  "R0620": [
+    "clove",
+    "lemon",
+    "hazelnut"
+  ],
+  "R0621": [
+    "lemon",
+    "caramel",
+    "jasmine",
+    "dark_chocolate",
+    "blackcurrant",
+    "clove"
+  ],
+  "R0622": [
+    "hazelnut",
+    "dark_chocolate",
+    "orange",
+    "blackcurrant",
+    "caramel",
+    "almond",
+    "pineapple"
+  ],
+  "R0623": [
+    "honey",
+    "caramel",
+    "toasted",
+    "almond",
+    "dark_chocolate"
+  ],
+  "R0624": [
+    "honey",
+    "cinnamon",
+    "jasmine",
+    "raspberry"
+  ],
+  "R0625": [
+    "dark_chocolate",
+    "lemon",
+    "orange",
+    "toasted"
+  ],
+  "R0626": [
+    "honey",
+    "dark_chocolate",
+    "orange",
+    "rose",
+    "jasmine",
+    "almond"
+  ],
+  "R0627": [
+    "honey",
+    "blackcurrant",
+    "blackcurrant",
+    "lemon",
+    "cinnamon",
+    "caramel"
+  ],
+  "R0628": [
+    "almond",
+    "toasted",
+    "dark_chocolate",
+    "caramel",
+    "honey",
+    "lemon",
+    "clove"
+  ],
+  "R0629": [
+    "raspberry",
+    "raspberry",
+    "lemon",
+    "jasmine",
+    "almond",
+    "dark_chocolate",
+    "hazelnut"
+  ],
+  "R0630": [
+    "pineapple",
+    "raspberry",
+    "caramel",
+    "caramel",
+    "mango"
+  ],
+  "R0631": [
+    "lemon",
+    "blackcurrant",
+    "almond",
+    "clove",
+    "caramel",
+    "dark_chocolate",
+    "raspberry"
+  ],
+  "R0632": [
+    "orange",
+    "hazelnut",
+    "mango",
+    "jasmine",
+    "rose",
+    "lemon",
+    "cinnamon"
+  ],
+  "R0633": [
+    "cinnamon",
+    "mango",
+    "rose"
+  ],
+  "R0634": [
+    "mango",
+    "dark_chocolate",
+    "lemon",
+    "almond",
+    "rose",
+    "toasted",
+    "toasted",
+    "clove"
+  ],
+  "R0635": [
+    "blackcurrant",
+    "honey",
+    "clove",
+    "raspberry",
+    "caramel",
+    "lemon",
+    "lemon",
+    "rose"
+  ],
+  "R0636": [
+    "cinnamon",
+    "raspberry",
+    "caramel",
+    "blackcurrant",
+    "almond",
+    "lemon",
+    "hazelnut"
+  ],
+  "R0637": [
+    "honey",
+    "caramel",
+    "pineapple",
+    "toasted",
+    "clove",
+    "almond",
+    "mango",
+    "caramel"
+  ],
+  "R0638": [
+    "almond",
+    "honey",
+    "orange",
+    "toasted"
+  ],
+  "R0639": [
+    "rose",
+    "clove",
+    "honey",
+    "toasted",
+    "jasmine",
+    "jasmine",
+    "caramel",
+    "raspberry"
+  ],
+  "R0640": [
+    "honey",
+    "dark_chocolate",
+    "mango",
+    "rose",
+    "cinnamon",
+    "cinnamon"
+  ],
+  "R0641": [
+    "orange",
+    "raspberry",
+    "honey",
+    "almond",
+    "toasted",
+    "blackcurrant",
+    "caramel"
+  ],
+  "R0642": [
+    "raspberry",
+    "caramel",
+    "caramel",
+    "rose",
+    "jasmine",
+    "pineapple",
+    "hazelnut"
+  ],
+  "R0643": [
+    "honey",
+    "toasted",
+    "lemon"
+  ],
+  "R0644": [
+    "jasmine",
+    "toasted",
+    "dark_chocolate",
+    "honey",
+    "honey",
+    "lemon"
+  ],
+  "R0645": [
+    "dark_chocolate",
+    "blackcurrant",
+    "hazelnut",
+    "clove"
+  ],
+  "R0646": [
+    "honey",
+    "raspberry",
+    "pineapple",
+    "orange"
+  ],
+  "R0647": [
+    "raspberry",
+    "lemon",
+    "orange",
+    "almond",
+    "jasmine",
+    "jasmine",
+    "honey",
+    "dark_chocolate"
+  ],
+  "R0648": [
+    "orange",
+    "dark_chocolate",
+    "jasmine",
+    "almond",
+    "honey"
+  ],
+  "R0649": [
+    "mango",
+    "cinnamon",
+    "rose",
+    "orange",
+    "pineapple",
+    "blackcurrant",
+    "almond"
+  ],
+  "R0650": [
+    "cinnamon",
+    "pineapple",
+    "rose",
+    "clove",
+    "caramel",
+    "lemon",
+    "raspberry"
+  ],
+  "R0651": [
+    "dark_chocolate",
+    "lemon",
+    "blackcurrant",
+    "clove",
+    "caramel",
+    "hazelnut",
+    "almond"
+  ],
+  "R0652": [
+    "honey",
+    "rose",
+    "blackcurrant",
+    "almond",
+    "lemon",
+    "mango",
+    "pineapple"
+  ],
+  "R0653": [
+    "raspberry",
+    "raspberry",
+    "rose",
+    "clove"
+  ],
+  "R0654": [
+    "raspberry",
+    "blackcurrant",
+    "orange",
+    "honey",
+    "clove",
+    "hazelnut",
+    "dark_chocolate",
+    "dark_chocolate"
+  ],
+  "R0655": [
+    "toasted",
+    "mango",
+    "cinnamon"
+  ],
+  "R0656": [
+    "toasted",
+    "lemon",
+    "rose",
+    "caramel",
+    "mango",
+    "raspberry"
+  ],
+  "R0657": [
+    "pineapple",
+    "orange",
+    "toasted",
+    "cinnamon",
+    "jasmine",
+    "lemon",
+    "lemon",
+    "honey"
+  ],
+  "R0658": [
+    "raspberry",
+    "almond",
+    "caramel",
+    "blackcurrant",
+    "pineapple",
+    "clove"
+  ],
+  "R0659": [
+    "almond",
+    "pineapple",
+    "pineapple",
+    "toasted",
+    "raspberry",
+    "rose",
+    "blackcurrant"
+  ],
+  "R0660": [
+    "blackcurrant",
+    "clove",
+    "toasted",
+    "dark_chocolate"
+  ],
+  "R0661": [
+    "pineapple",
+    "lemon",
+    "lemon",
+    "orange",
+    "hazelnut",
+    "toasted",
+    "almond"
+  ],
+  "R0662": [
+    "raspberry",
+    "dark_chocolate",
+    "toasted",
+    "orange",
+    "mango",
+    "rose"
+  ],
+  "R0663": [
+    "almond",
+    "hazelnut",
+    "hazelnut",
+    "cinnamon",
+    "raspberry"
+  ],
+  "R0664": [
+    "almond",
+    "honey",
+    "dark_chocolate",
+    "raspberry"
+  ],
+  "R0665": [
+    "clove",
+    "caramel",
+    "jasmine"
+  ],
+  "R0666": [
+    "clove",
+    "mango",
+    "orange",
+    "jasmine"
+  ],
+  "R0667": [
+    "toasted",
+    "honey",
+    "jasmine",
+    "clove",
+    "rose",
+    "raspberry",
+    "almond"
+  ],
+  "R0668": [
+    "lemon",
+    "raspberry",
+    "orange",
+    "dark_chocolate",
+    "pineapple",
+    "jasmine",
+    "jasmine",
+    "rose",
+    "rose"
+  ],
+  "R0669": [
+    "jasmine",
+    "raspberry",
+    "caramel",
+    "almond"
+  ],
+  "R0670": [
+    "honey",
+    "lemon",
+    "lemon",
+    "caramel",
+    "mango",
+    "jasmine",
+    "jasmine",
+    "rose",
+    "raspberry"
+  ],
+  "R0671": [
+    "toasted",
+    "clove",
+    "dark_chocolate",
+    "mango",
+    "mango",
+    "orange"
+  ],
+  "R0672": [
+    "cinnamon",
+    "caramel",
+    "hazelnut",
+    "dark_chocolate",
+    "pineapple",
+    "toasted"
+  ],
+  "R0673": [
+    "hazelnut",
+    "mango",
+    "honey",
+    "dark_chocolate",
+    "pineapple",
+    "clove",
+    "raspberry"
+  ],
+  "R0674": [
+    "mango",
+    "mango",
+    "cinnamon",
+    "lemon",
+    "lemon",
+    "orange",
+    "raspberry",
+    "honey"
+  ],
+  "R0675": [
+    "caramel",
+    "honey",
+    "jasmine",
+    "cinnamon",
+    "orange",
+    "dark_chocolate",
+    "clove",
+    "clove"
+  ],
+  "R0676": [
+    "hazelnut",
+    "pineapple",
+    "jasmine",
+    "jasmine",
+    "orange",
+    "blackcurrant",
+    "raspberry",
+    "almond"
+  ],
+  "R0677": [
+    "honey",
+    "dark_chocolate",
+    "clove",
+    "orange",
+    "rose"
+  ],
+  "R0678": [
+    "honey",
+    "honey",
+    "blackcurrant",
+    "rose",
+    "caramel"
+  ],
+  "R0679": [
+    "jasmine",
+    "clove",
+    "dark_chocolate",
+    "almond"
+  ],
+  "R0680": [
+    "almond",
+    "honey",
+    "mango",
+    "orange",
+    "pineapple",
+    "pineapple"
+  ],
+  "R0681": [
+    "jasmine",
+    "orange",
+    "dark_chocolate",
+    "hazelnut",
+    "hazelnut"
+  ],
+  "R0682": [
+    "rose",
+    "pineapple",
+    "orange",
+    "jasmine",
+    "dark_chocolate",
+    "caramel",
+    "caramel"
+  ],
+  "R0683": [
+    "lemon",
+    "almond",
+    "orange",
+    "honey"
+  ],
+  "R0684": [
+    "rose",
+    "pineapple",
+    "caramel",
+    "orange"
+  ],
+  "R0685": [
+    "almond",
+    "honey",
+    "raspberry",
+    "raspberry",
+    "rose",
+    "hazelnut"
+  ],
+  "R0686": [
+    "rose",
+    "mango",
+    "raspberry",
+    "almond",
+    "blackcurrant",
+    "honey",
+    "caramel"
+  ],
+  "R0687": [
+    "blackcurrant",
+    "pineapple",
+    "lemon"
+  ],
+  "R0688": [
+    "orange",
+    "toasted",
+    "hazelnut",
+    "lemon",
+    "caramel",
+    "blackcurrant",
+    "dark_chocolate"
+  ],
+  "R0689": [
+    "clove",
+    "pineapple",
+    "blackcurrant",
+    "toasted",
+    "mango",
+    "jasmine",
+    "hazelnut"
+  ],
+  "R0690": [
+    "jasmine",
+    "clove",
+    "clove",
+    "almond"
+  ],
+  "R0691": [
+    "rose",
+    "blackcurrant",
+    "almond",
+    "orange",
+    "toasted",
+    "mango"
+  ],
+  "R0692": [
+    "dark_chocolate",
+    "almond",
+    "lemon",
+    "pineapple",
+    "orange"
+  ],
+  "R0693": [
+    "hazelnut",
+    "almond",
+    "jasmine",
+    "clove"
+  ],
+  "R0694": [
+    "orange",
+    "mango",
+    "hazelnut"
+  ],
+  "R0695": [
+    "blackcurrant",
+    "dark_chocolate",
+    "clove",
+    "orange",
+    "orange",
+    "toasted",
+    "toasted",
+    "caramel",
+    "caramel",
+    "honey"
+  ],
+  "R0696": [
+    "dark_chocolate",
+    "honey",
+    "almond",
+    "jasmine",
+    "cinnamon",
+    "caramel",
+    "orange"
+  ],
+  "R0697": [
+    "dark_chocolate",
+    "clove",
+    "almond",
+    "rose",
+    "orange",
+    "caramel",
+    "honey"
+  ],
+  "R0698": [
+    "honey",
+    "blackcurrant",
+    "blackcurrant",
+    "toasted",
+    "toasted",
+    "cinnamon",
+    "almond"
+  ],
+  "R0699": [
+    "blackcurrant",
+    "honey",
+    "orange",
+    "lemon",
+    "lemon",
+    "caramel",
+    "cinnamon"
+  ],
+  "R0700": [
+    "dark_chocolate",
+    "honey",
+    "clove",
+    "clove"
+  ],
+  "R0701": [
+    "cinnamon",
+    "cinnamon",
+    "clove",
+    "clove",
+    "pineapple",
+    "mango",
+    "lemon"
+  ],
+  "R0702": [
+    "cinnamon",
+    "toasted",
+    "blackcurrant",
+    "clove",
+    "pineapple"
+  ],
+  "R0703": [
+    "almond",
+    "honey",
+    "mango",
+    "clove",
+    "orange",
+    "orange",
+    "caramel",
+    "toasted"
+  ],
+  "R0704": [
+    "honey",
+    "almond",
+    "jasmine",
+    "caramel",
+    "cinnamon",
+    "cinnamon",
+    "blackcurrant",
+    "rose"
+  ],
+  "R0705": [
+    "almond",
+    "hazelnut",
+    "hazelnut",
+    "raspberry",
+    "jasmine",
+    "toasted"
+  ],
+  "R0706": [
+    "jasmine",
+    "mango",
+    "dark_chocolate"
+  ],
+  "R0707": [
+    "honey",
+    "honey",
+    "toasted",
+    "mango",
+    "caramel",
+    "orange",
+    "rose",
+    "rose"
+  ],
+  "R0708": [
+    "clove",
+    "cinnamon",
+    "jasmine",
+    "rose",
+    "hazelnut",
+    "pineapple",
+    "honey"
+  ],
+  "R0709": [
+    "hazelnut",
+    "jasmine",
+    "blackcurrant",
+    "dark_chocolate",
+    "orange",
+    "toasted",
+    "raspberry"
+  ],
+  "R0710": [
+    "honey",
+    "almond",
+    "mango",
+    "clove",
+    "lemon",
+    "pineapple",
+    "raspberry"
+  ],
+  "R0711": [
+    "dark_chocolate",
+    "blackcurrant",
+    "raspberry",
+    "raspberry",
+    "lemon"
+  ],
+  "R0712": [
+    "orange",
+    "caramel",
+    "caramel",
+    "hazelnut"
+  ],
+  "R0713": [
+    "raspberry",
+    "almond",
+    "rose",
+    "orange",
+    "toasted",
+    "honey"
+  ],
+  "R0714": [
+    "blackcurrant",
+    "honey",
+    "honey",
+    "caramel"
+  ],
+  "R0715": [
+    "rose",
+    "hazelnut",
+    "mango"
+  ],
+  "R0716": [
+    "raspberry",
+    "raspberry",
+    "clove",
+    "caramel",
+    "almond",
+    "rose",
+    "rose",
+    "jasmine",
+    "jasmine",
+    "pineapple"
+  ],
+  "R0717": [
+    "honey",
+    "raspberry",
+    "almond",
+    "toasted",
+    "mango"
+  ],
+  "R0718": [
+    "blackcurrant",
+    "honey",
+    "jasmine",
+    "caramel",
+    "toasted",
+    "hazelnut",
+    "dark_chocolate"
+  ],
+  "R0719": [
+    "almond",
+    "hazelnut",
+    "raspberry",
+    "mango",
+    "jasmine",
+    "jasmine",
+    "dark_chocolate",
+    "cinnamon"
+  ],
+  "R0720": [
+    "cinnamon",
+    "raspberry",
+    "almond",
+    "jasmine",
+    "caramel",
+    "caramel",
+    "mango",
+    "pineapple"
+  ],
+  "R0721": [
+    "orange",
+    "honey",
+    "jasmine",
+    "blackcurrant",
+    "blackcurrant",
+    "toasted",
+    "hazelnut",
+    "hazelnut"
+  ],
+  "R0722": [
+    "toasted",
+    "honey",
+    "honey",
+    "raspberry",
+    "pineapple"
+  ],
+  "R0723": [
+    "lemon",
+    "rose",
+    "raspberry"
+  ],
+  "R0724": [
+    "toasted",
+    "clove",
+    "lemon"
+  ],
+  "R0725": [
+    "pineapple",
+    "raspberry",
+    "cinnamon",
+    "cinnamon",
+    "jasmine"
+  ],
+  "R0726": [
+    "pineapple",
+    "orange",
+    "mango",
+    "caramel"
+  ],
+  "R0727": [
+    "jasmine",
+    "orange",
+    "clove",
+    "mango",
+    "caramel",
+    "lemon"
+  ],
+  "R0728": [
+    "hazelnut",
+    "almond",
+    "almond",
+    "clove",
+    "pineapple",
+    "toasted",
+    "jasmine",
+    "jasmine"
+  ],
+  "R0729": [
+    "dark_chocolate",
+    "mango",
+    "raspberry"
+  ],
+  "R0730": [
+    "caramel",
+    "mango",
+    "cinnamon",
+    "rose",
+    "raspberry"
+  ],
+  "R0731": [
+    "mango",
+    "hazelnut",
+    "orange",
+    "almond",
+    "blackcurrant",
+    "blackcurrant",
+    "raspberry",
+    "raspberry"
+  ],
+  "R0732": [
+    "clove",
+    "blackcurrant",
+    "blackcurrant",
+    "mango",
+    "toasted"
+  ],
+  "R0733": [
+    "caramel",
+    "hazelnut",
+    "honey",
+    "rose"
+  ],
+  "R0734": [
+    "cinnamon",
+    "honey",
+    "orange",
+    "raspberry"
+  ],
+  "R0735": [
+    "rose",
+    "honey",
+    "orange",
+    "blackcurrant",
+    "clove",
+    "mango"
+  ],
+  "R0736": [
+    "jasmine",
+    "jasmine",
+    "rose",
+    "toasted",
+    "honey",
+    "honey"
+  ],
+  "R0737": [
+    "clove",
+    "cinnamon",
+    "dark_chocolate",
+    "pineapple",
+    "hazelnut",
+    "almond",
+    "toasted"
+  ],
+  "R0738": [
+    "toasted",
+    "hazelnut",
+    "cinnamon",
+    "honey",
+    "jasmine",
+    "almond",
+    "pineapple"
+  ],
+  "R0739": [
+    "jasmine",
+    "hazelnut",
+    "pineapple",
+    "almond",
+    "lemon",
+    "blackcurrant",
+    "honey",
+    "honey"
+  ],
+  "R0740": [
+    "toasted",
+    "toasted",
+    "caramel",
+    "honey",
+    "raspberry",
+    "cinnamon",
+    "dark_chocolate",
+    "pineapple"
+  ],
+  "R0741": [
+    "mango",
+    "mango",
+    "orange",
+    "toasted",
+    "pineapple",
+    "raspberry",
+    "rose"
+  ],
+  "R0742": [
+    "caramel",
+    "almond",
+    "rose",
+    "dark_chocolate",
+    "raspberry"
+  ],
+  "R0743": [
+    "honey",
+    "almond",
+    "lemon",
+    "jasmine"
+  ],
+  "R0744": [
+    "pineapple",
+    "honey",
+    "clove",
+    "clove",
+    "dark_chocolate"
+  ],
+  "R0745": [
+    "honey",
+    "honey",
+    "dark_chocolate",
+    "blackcurrant",
+    "lemon",
+    "toasted",
+    "hazelnut"
+  ],
+  "R0746": [
+    "almond",
+    "honey",
+    "mango"
+  ],
+  "R0747": [
+    "toasted",
+    "jasmine",
+    "blackcurrant",
+    "mango",
+    "mango",
+    "pineapple",
+    "cinnamon"
+  ],
+  "R0748": [
+    "rose",
+    "raspberry",
+    "mango",
+    "honey",
+    "dark_chocolate",
+    "lemon",
+    "pineapple"
+  ],
+  "R0749": [
+    "pineapple",
+    "jasmine",
+    "orange",
+    "lemon",
+    "clove"
+  ],
+  "R0750": [
+    "honey",
+    "lemon",
+    "pineapple",
+    "clove",
+    "orange",
+    "orange"
+  ],
+  "R0751": [
+    "almond",
+    "toasted",
+    "dark_chocolate",
+    "jasmine"
+  ],
+  "R0752": [
+    "toasted",
+    "raspberry",
+    "lemon",
+    "jasmine",
+    "almond"
+  ],
+  "R0753": [
+    "blackcurrant",
+    "clove",
+    "jasmine",
+    "rose",
+    "rose",
+    "raspberry",
+    "almond"
+  ],
+  "R0754": [
+    "caramel",
+    "clove",
+    "cinnamon",
+    "mango"
+  ],
+  "R0755": [
+    "cinnamon",
+    "raspberry",
+    "blackcurrant"
+  ],
+  "R0756": [
+    "blackcurrant",
+    "honey",
+    "raspberry",
+    "almond",
+    "cinnamon",
+    "orange",
+    "orange",
+    "clove"
+  ],
+  "R0757": [
+    "lemon",
+    "lemon",
+    "almond",
+    "honey",
+    "jasmine",
+    "mango",
+    "blackcurrant",
+    "cinnamon"
+  ],
+  "R0758": [
+    "orange",
+    "raspberry",
+    "caramel",
+    "honey",
+    "hazelnut"
+  ],
+  "R0759": [
+    "cinnamon",
+    "rose",
+    "raspberry",
+    "almond",
+    "honey",
+    "jasmine",
+    "caramel"
+  ],
+  "R0760": [
+    "toasted",
+    "almond",
+    "rose",
+    "raspberry"
+  ],
+  "R0761": [
+    "mango",
+    "orange",
+    "almond",
+    "caramel",
+    "hazelnut"
+  ],
+  "R0762": [
+    "almond",
+    "caramel",
+    "orange",
+    "honey",
+    "dark_chocolate",
+    "jasmine"
+  ],
+  "R0763": [
+    "pineapple",
+    "orange",
+    "mango",
+    "raspberry",
+    "lemon",
+    "jasmine"
+  ],
+  "R0764": [
+    "jasmine",
+    "honey",
+    "almond",
+    "blackcurrant",
+    "mango",
+    "dark_chocolate"
+  ],
+  "R0765": [
+    "cinnamon",
+    "lemon",
+    "orange"
+  ],
+  "R0766": [
+    "toasted",
+    "clove",
+    "clove",
+    "rose",
+    "pineapple",
+    "orange"
+  ],
+  "R0767": [
+    "hazelnut",
+    "orange",
+    "mango"
+  ],
+  "R0768": [
+    "rose",
+    "cinnamon",
+    "hazelnut"
+  ],
+  "R0769": [
+    "toasted",
+    "mango",
+    "mango",
+    "jasmine"
+  ],
+  "R0770": [
+    "cinnamon",
+    "lemon",
+    "toasted",
+    "toasted",
+    "hazelnut",
+    "hazelnut"
+  ],
+  "R0771": [
+    "mango",
+    "almond",
+    "almond",
+    "rose",
+    "rose",
+    "clove",
+    "raspberry",
+    "cinnamon"
+  ],
+  "R0772": [
+    "mango",
+    "honey",
+    "toasted",
+    "toasted"
+  ],
+  "R0773": [
+    "mango",
+    "clove",
+    "jasmine",
+    "rose",
+    "rose",
+    "pineapple"
+  ],
+  "R0774": [
+    "honey",
+    "toasted",
+    "lemon",
+    "lemon",
+    "orange",
+    "caramel"
+  ],
+  "R0775": [
+    "clove",
+    "caramel",
+    "toasted",
+    "jasmine",
+    "honey",
+    "mango",
+    "raspberry",
+    "honey"
+  ],
+  "R0776": [
+    "mango",
+    "orange",
+    "dark_chocolate",
+    "dark_chocolate",
+    "jasmine",
+    "raspberry",
+    "hazelnut"
+  ],
+  "R0777": [
+    "honey",
+    "orange",
+    "clove",
+    "jasmine",
+    "caramel",
+    "almond",
+    "dark_chocolate"
+  ],
+  "R0778": [
+    "jasmine",
+    "jasmine",
+    "honey",
+    "almond",
+    "orange",
+    "clove",
+    "pineapple"
+  ],
+  "R0779": [
+    "orange",
+    "pineapple",
+    "clove"
+  ],
+  "R0780": [
+    "rose",
+    "blackcurrant",
+    "dark_chocolate",
+    "dark_chocolate",
+    "lemon",
+    "honey",
+    "toasted"
+  ],
+  "R0781": [
+    "lemon",
+    "orange",
+    "honey",
+    "toasted",
+    "dark_chocolate",
+    "almond",
+    "clove"
+  ],
+  "R0782": [
+    "cinnamon",
+    "cinnamon",
+    "caramel",
+    "mango"
+  ],
+  "R0783": [
+    "almond",
+    "mango",
+    "raspberry",
+    "raspberry",
+    "honey"
+  ],
+  "R0784": [
+    "honey",
+    "jasmine",
+    "cinnamon",
+    "lemon"
+  ],
+  "R0785": [
+    "dark_chocolate",
+    "dark_chocolate",
+    "lemon",
+    "cinnamon",
+    "almond",
+    "cinnamon"
+  ],
+  "R0786": [
+    "pineapple",
+    "rose",
+    "rose",
+    "mango",
+    "clove",
+    "toasted",
+    "lemon"
+  ],
+  "R0787": [
+    "rose",
+    "rose",
+    "mango",
+    "almond",
+    "honey",
+    "cinnamon"
+  ],
+  "R0788": [
+    "lemon",
+    "raspberry",
+    "raspberry",
+    "rose",
+    "mango",
+    "blackcurrant",
+    "blackcurrant"
+  ],
+  "R0789": [
+    "dark_chocolate",
+    "almond",
+    "pineapple",
+    "jasmine",
+    "clove",
+    "raspberry",
+    "caramel"
+  ],
+  "R0790": [
+    "honey",
+    "toasted",
+    "toasted",
+    "orange"
+  ],
+  "R0791": [
+    "dark_chocolate",
+    "orange",
+    "orange",
+    "honey",
+    "hazelnut",
+    "toasted",
+    "caramel",
+    "almond"
+  ],
+  "R0792": [
+    "jasmine",
+    "pineapple",
+    "blackcurrant",
+    "blackcurrant"
+  ],
+  "R0793": [
+    "raspberry",
+    "blackcurrant",
+    "pineapple",
+    "jasmine",
+    "hazelnut",
+    "mango"
+  ],
+  "R0794": [
+    "caramel",
+    "cinnamon",
+    "lemon",
+    "orange",
+    "honey",
+    "pineapple",
+    "pineapple",
+    "hazelnut",
+    "hazelnut"
+  ],
+  "R0795": [
+    "jasmine",
+    "raspberry",
+    "cinnamon"
+  ],
+  "R0796": [
+    "pineapple",
+    "mango",
+    "hazelnut",
+    "hazelnut"
+  ],
+  "R0797": [
+    "jasmine",
+    "raspberry",
+    "dark_chocolate",
+    "caramel",
+    "caramel",
+    "rose"
+  ],
+  "R0798": [
+    "honey",
+    "raspberry",
+    "caramel",
+    "clove"
+  ],
+  "R0799": [
+    "toasted",
+    "dark_chocolate",
+    "hazelnut",
+    "hazelnut",
+    "almond",
+    "pineapple"
+  ],
+  "R0800": [
+    "caramel",
+    "dark_chocolate",
+    "dark_chocolate",
+    "mango",
+    "lemon",
+    "pineapple"
+  ],
+  "R0801": [
+    "toasted",
+    "toasted",
+    "lemon",
+    "clove",
+    "hazelnut",
+    "honey"
+  ],
+  "R0802": [
+    "mango",
+    "orange",
+    "orange",
+    "honey",
+    "rose",
+    "toasted",
+    "raspberry"
+  ],
+  "R0803": [
+    "rose",
+    "orange",
+    "honey",
+    "raspberry",
+    "cinnamon",
+    "clove"
+  ],
+  "R0804": [
+    "jasmine",
+    "jasmine",
+    "caramel",
+    "orange",
+    "orange",
+    "raspberry"
+  ],
+  "R0805": [
+    "cinnamon",
+    "honey",
+    "almond",
+    "clove",
+    "dark_chocolate",
+    "dark_chocolate"
+  ],
+  "R0806": [
+    "clove",
+    "mango",
+    "almond",
+    "pineapple",
+    "pineapple"
+  ],
+  "R0807": [
+    "orange",
+    "raspberry",
+    "raspberry",
+    "almond"
+  ],
+  "R0808": [
+    "almond",
+    "dark_chocolate",
+    "honey",
+    "honey",
+    "mango",
+    "toasted",
+    "lemon",
+    "orange"
+  ],
+  "R0809": [
+    "blackcurrant",
+    "toasted",
+    "pineapple",
+    "hazelnut"
+  ],
+  "R0810": [
+    "orange",
+    "mango",
+    "jasmine",
+    "jasmine"
+  ],
+  "R0811": [
+    "pineapple",
+    "almond",
+    "blackcurrant",
+    "cinnamon",
+    "dark_chocolate",
+    "pineapple"
+  ],
+  "R0812": [
+    "honey",
+    "blackcurrant",
+    "blackcurrant",
+    "almond",
+    "pineapple",
+    "rose",
+    "lemon",
+    "lemon",
+    "clove"
+  ],
+  "R0813": [
+    "orange",
+    "raspberry",
+    "hazelnut",
+    "cinnamon",
+    "cinnamon",
+    "almond",
+    "toasted",
+    "jasmine"
+  ],
+  "R0814": [
+    "toasted",
+    "toasted",
+    "raspberry",
+    "blackcurrant",
+    "rose",
+    "lemon"
+  ],
+  "R0815": [
+    "toasted",
+    "honey",
+    "lemon",
+    "mango",
+    "almond",
+    "blackcurrant",
+    "pineapple"
+  ],
+  "R0816": [
+    "almond",
+    "jasmine",
+    "mango",
+    "mango"
+  ],
+  "R0817": [
+    "raspberry",
+    "rose",
+    "blackcurrant",
+    "blackcurrant",
+    "clove",
+    "jasmine",
+    "hazelnut",
+    "toasted"
+  ],
+  "R0818": [
+    "dark_chocolate",
+    "dark_chocolate",
+    "almond",
+    "pineapple",
+    "caramel",
+    "blackcurrant",
+    "lemon",
+    "lemon"
+  ],
+  "R0819": [
+    "orange",
+    "orange",
+    "clove",
+    "raspberry",
+    "cinnamon",
+    "rose",
+    "almond"
+  ],
+  "R0820": [
+    "caramel",
+    "honey",
+    "rose"
+  ],
+  "R0821": [
+    "toasted",
+    "jasmine",
+    "orange",
+    "almond",
+    "cinnamon",
+    "lemon",
+    "rose"
+  ],
+  "R0822": [
+    "rose",
+    "jasmine",
+    "blackcurrant",
+    "toasted"
+  ],
+  "R0823": [
+    "almond",
+    "orange",
+    "mango",
+    "pineapple",
+    "pineapple"
+  ],
+  "R0824": [
+    "clove",
+    "clove",
+    "honey",
+    "raspberry",
+    "pineapple",
+    "mango",
+    "cinnamon"
+  ],
+  "R0825": [
+    "orange",
+    "blackcurrant",
+    "almond",
+    "caramel",
+    "lemon"
+  ],
+  "R0826": [
+    "rose",
+    "cinnamon",
+    "almond",
+    "honey",
+    "pineapple",
+    "toasted"
+  ],
+  "R0827": [
+    "caramel",
+    "jasmine",
+    "jasmine",
+    "rose",
+    "clove",
+    "cinnamon"
+  ],
+  "R0828": [
+    "toasted",
+    "jasmine",
+    "blackcurrant",
+    "blackcurrant",
+    "dark_chocolate",
+    "pineapple"
+  ],
+  "R0829": [
+    "toasted",
+    "toasted",
+    "mango",
+    "pineapple",
+    "almond",
+    "almond",
+    "rose"
+  ],
+  "R0830": [
+    "clove",
+    "dark_chocolate",
+    "honey",
+    "toasted",
+    "jasmine"
+  ],
+  "R0831": [
+    "honey",
+    "caramel",
+    "mango",
+    "mango",
+    "toasted",
+    "lemon",
+    "blackcurrant",
+    "rose"
+  ],
+  "R0832": [
+    "pineapple",
+    "hazelnut",
+    "caramel",
+    "mango",
+    "toasted",
+    "clove"
+  ],
+  "R0833": [
+    "caramel",
+    "lemon",
+    "clove",
+    "jasmine",
+    "jasmine",
+    "blackcurrant",
+    "cinnamon",
+    "orange",
+    "orange"
+  ],
+  "R0834": [
+    "clove",
+    "honey",
+    "lemon",
+    "mango"
+  ],
+  "R0835": [
+    "toasted",
+    "raspberry",
+    "caramel",
+    "caramel"
+  ],
+  "R0836": [
+    "orange",
+    "orange",
+    "caramel",
+    "caramel",
+    "raspberry",
+    "dark_chocolate",
+    "dark_chocolate",
+    "honey",
+    "toasted",
+    "hazelnut",
+    "hazelnut"
+  ],
+  "R0837": [
+    "jasmine",
+    "honey",
+    "lemon"
+  ],
+  "R0838": [
+    "caramel",
+    "pineapple",
+    "clove"
+  ],
+  "R0839": [
+    "honey",
+    "dark_chocolate",
+    "toasted",
+    "clove",
+    "jasmine",
+    "jasmine",
+    "hazelnut",
+    "lemon"
+  ],
+  "R0840": [
+    "almond",
+    "rose",
+    "blackcurrant",
+    "clove"
+  ],
+  "R0841": [
+    "orange",
+    "raspberry",
+    "caramel",
+    "caramel",
+    "honey",
+    "clove",
+    "clove",
+    "toasted"
+  ],
+  "R0842": [
+    "honey",
+    "rose",
+    "almond",
+    "hazelnut",
+    "caramel"
+  ],
+  "R0843": [
+    "orange",
+    "mango",
+    "jasmine"
+  ],
+  "R0844": [
+    "almond",
+    "almond",
+    "orange",
+    "lemon"
+  ],
+  "R0845": [
+    "toasted",
+    "almond",
+    "caramel",
+    "lemon",
+    "blackcurrant",
+    "pineapple",
+    "rose"
+  ],
+  "R0846": [
+    "hazelnut",
+    "hazelnut",
+    "mango",
+    "dark_chocolate",
+    "dark_chocolate"
+  ],
+  "R0847": [
+    "orange",
+    "lemon",
+    "toasted"
+  ],
+  "R0848": [
+    "orange",
+    "raspberry",
+    "cinnamon",
+    "pineapple",
+    "clove",
+    "hazelnut"
+  ],
+  "R0849": [
+    "rose",
+    "raspberry",
+    "jasmine",
+    "jasmine",
+    "pineapple",
+    "pineapple",
+    "honey",
+    "caramel"
+  ],
+  "R0850": [
+    "dark_chocolate",
+    "caramel",
+    "hazelnut",
+    "toasted",
+    "pineapple",
+    "dark_chocolate"
+  ],
+  "R0851": [
+    "caramel",
+    "orange",
+    "almond",
+    "clove",
+    "rose"
+  ],
+  "R0852": [
+    "mango",
+    "blackcurrant",
+    "orange",
+    "honey",
+    "honey",
+    "raspberry",
+    "hazelnut",
+    "clove"
+  ],
+  "R0853": [
+    "cinnamon",
+    "toasted",
+    "jasmine"
+  ],
+  "R0854": [
+    "toasted",
+    "orange",
+    "orange",
+    "mango",
+    "honey"
+  ],
+  "R0855": [
+    "caramel",
+    "jasmine",
+    "hazelnut",
+    "almond",
+    "almond"
+  ],
+  "R0856": [
+    "raspberry",
+    "toasted",
+    "jasmine",
+    "caramel"
+  ],
+  "R0857": [
+    "lemon",
+    "lemon",
+    "cinnamon",
+    "almond",
+    "jasmine",
+    "caramel"
+  ],
+  "R0858": [
+    "jasmine",
+    "caramel",
+    "caramel",
+    "hazelnut"
+  ],
+  "R0859": [
+    "almond",
+    "blackcurrant",
+    "blackcurrant",
+    "hazelnut",
+    "raspberry",
+    "orange",
+    "toasted",
+    "jasmine"
+  ],
+  "R0860": [
+    "orange",
+    "honey",
+    "pineapple",
+    "jasmine",
+    "jasmine",
+    "clove",
+    "hazelnut",
+    "raspberry"
+  ],
+  "R0861": [
+    "lemon",
+    "mango",
+    "dark_chocolate",
+    "orange",
+    "orange"
+  ],
+  "R0862": [
+    "toasted",
+    "caramel",
+    "jasmine",
+    "almond"
+  ],
+  "R0863": [
+    "almond",
+    "toasted",
+    "caramel",
+    "caramel",
+    "cinnamon",
+    "cinnamon"
+  ],
+  "R0864": [
+    "clove",
+    "blackcurrant",
+    "pineapple",
+    "pineapple",
+    "lemon",
+    "caramel",
+    "hazelnut"
+  ],
+  "R0865": [
+    "dark_chocolate",
+    "pineapple",
+    "jasmine"
+  ],
+  "R0866": [
+    "orange",
+    "cinnamon",
+    "cinnamon",
+    "jasmine",
+    "honey"
+  ],
+  "R0867": [
+    "almond",
+    "almond",
+    "cinnamon",
+    "orange"
+  ],
+  "R0868": [
+    "almond",
+    "mango",
+    "hazelnut",
+    "blackcurrant",
+    "blackcurrant",
+    "caramel",
+    "rose"
+  ],
+  "R0869": [
+    "hazelnut",
+    "almond",
+    "caramel"
+  ],
+  "R0870": [
+    "clove",
+    "honey",
+    "caramel",
+    "orange"
+  ],
+  "R0871": [
+    "almond",
+    "clove",
+    "toasted",
+    "honey",
+    "jasmine",
+    "blackcurrant",
+    "dark_chocolate"
+  ],
+  "R0872": [
+    "almond",
+    "lemon",
+    "rose",
+    "orange",
+    "mango",
+    "honey",
+    "jasmine"
+  ],
+  "R0873": [
+    "clove",
+    "clove",
+    "mango",
+    "raspberry"
+  ],
+  "R0874": [
+    "mango",
+    "almond",
+    "cinnamon",
+    "jasmine",
+    "honey",
+    "orange",
+    "hazelnut"
+  ],
+  "R0875": [
+    "raspberry",
+    "blackcurrant",
+    "blackcurrant",
+    "jasmine",
+    "caramel",
+    "caramel",
+    "hazelnut",
+    "hazelnut",
+    "almond",
+    "mango"
+  ],
+  "R0876": [
+    "almond",
+    "blackcurrant",
+    "hazelnut",
+    "jasmine",
+    "rose",
+    "clove",
+    "clove"
+  ],
+  "R0877": [
+    "orange",
+    "orange",
+    "honey",
+    "clove",
+    "cinnamon",
+    "blackcurrant",
+    "hazelnut",
+    "raspberry"
+  ],
+  "R0878": [
+    "caramel",
+    "toasted",
+    "mango",
+    "honey",
+    "orange",
+    "jasmine"
+  ],
+  "R0879": [
+    "lemon",
+    "dark_chocolate",
+    "dark_chocolate",
+    "mango",
+    "rose",
+    "caramel"
+  ],
+  "R0880": [
+    "orange",
+    "dark_chocolate",
+    "hazelnut"
+  ],
+  "R0881": [
+    "pineapple",
+    "rose",
+    "raspberry",
+    "almond",
+    "mango",
+    "caramel",
+    "toasted"
+  ],
+  "R0882": [
+    "raspberry",
+    "raspberry",
+    "cinnamon",
+    "pineapple",
+    "lemon",
+    "clove",
+    "blackcurrant",
+    "honey"
+  ],
+  "R0883": [
+    "lemon",
+    "lemon",
+    "almond",
+    "caramel",
+    "orange",
+    "orange",
+    "rose",
+    "raspberry"
+  ],
+  "R0884": [
+    "pineapple",
+    "hazelnut",
+    "caramel",
+    "toasted"
+  ],
+  "R0885": [
+    "hazelnut",
+    "hazelnut",
+    "mango",
+    "clove",
+    "pineapple",
+    "dark_chocolate",
+    "dark_chocolate",
+    "blackcurrant"
+  ],
+  "R0886": [
+    "orange",
+    "clove",
+    "cinnamon",
+    "pineapple",
+    "mango",
+    "rose",
+    "dark_chocolate"
+  ],
+  "R0887": [
+    "caramel",
+    "mango",
+    "cinnamon"
+  ],
+  "R0888": [
+    "raspberry",
+    "honey",
+    "dark_chocolate",
+    "clove",
+    "toasted"
+  ],
+  "R0889": [
+    "orange",
+    "clove",
+    "mango"
+  ],
+  "R0890": [
+    "mango",
+    "lemon",
+    "rose",
+    "pineapple"
+  ],
+  "R0891": [
+    "toasted",
+    "orange",
+    "almond",
+    "lemon",
+    "pineapple",
+    "honey",
+    "mango",
+    "mango"
+  ],
+  "R0892": [
+    "orange",
+    "honey",
+    "almond",
+    "raspberry",
+    "blackcurrant",
+    "lemon"
+  ],
+  "R0893": [
+    "toasted",
+    "raspberry",
+    "raspberry",
+    "hazelnut",
+    "lemon",
+    "jasmine"
+  ],
+  "R0894": [
+    "clove",
+    "toasted",
+    "lemon"
+  ],
+  "R0895": [
+    "mango",
+    "mango",
+    "cinnamon",
+    "caramel",
+    "caramel",
+    "hazelnut",
+    "hazelnut",
+    "orange",
+    "almond",
+    "almond"
+  ],
+  "R0896": [
+    "caramel",
+    "cinnamon",
+    "jasmine"
+  ],
+  "R0897": [
+    "caramel",
+    "mango",
+    "blackcurrant",
+    "cinnamon",
+    "cinnamon"
+  ],
+  "R0898": [
+    "honey",
+    "jasmine",
+    "pineapple",
+    "mango",
+    "clove",
+    "rose",
+    "hazelnut"
+  ],
+  "R0899": [
+    "dark_chocolate",
+    "raspberry",
+    "orange"
+  ],
+  "R0900": [
+    "honey",
+    "caramel",
+    "jasmine",
+    "orange",
+    "dark_chocolate"
+  ],
+  "R0901": [
+    "jasmine",
+    "rose",
+    "hazelnut",
+    "cinnamon",
+    "orange",
+    "lemon",
+    "mango",
+    "mango"
+  ],
+  "R0902": [
+    "jasmine",
+    "jasmine",
+    "toasted",
+    "honey",
+    "cinnamon",
+    "orange",
+    "rose",
+    "mango"
+  ],
+  "R0903": [
+    "honey",
+    "almond",
+    "caramel",
+    "clove",
+    "pineapple",
+    "mango",
+    "lemon"
+  ],
+  "R0904": [
+    "raspberry",
+    "jasmine",
+    "jasmine",
+    "orange",
+    "caramel"
+  ],
+  "R0905": [
+    "lemon",
+    "jasmine",
+    "almond",
+    "almond",
+    "caramel",
+    "toasted",
+    "orange",
+    "raspberry"
+  ],
+  "R0906": [
+    "almond",
+    "caramel",
+    "hazelnut",
+    "dark_chocolate",
+    "pineapple",
+    "lemon",
+    "honey",
+    "honey"
+  ],
+  "R0907": [
+    "cinnamon",
+    "jasmine",
+    "caramel",
+    "raspberry",
+    "honey",
+    "orange",
+    "blackcurrant"
+  ],
+  "R0908": [
+    "caramel",
+    "toasted",
+    "mango",
+    "rose"
+  ],
+  "R0909": [
+    "rose",
+    "almond",
+    "cinnamon",
+    "honey",
+    "pineapple"
+  ],
+  "R0910": [
+    "lemon",
+    "almond",
+    "pineapple",
+    "honey",
+    "raspberry",
+    "caramel",
+    "clove"
+  ],
+  "R0911": [
+    "hazelnut",
+    "mango",
+    "raspberry",
+    "cinnamon",
+    "dark_chocolate",
+    "orange",
+    "orange",
+    "pineapple"
+  ],
+  "R0912": [
+    "jasmine",
+    "toasted",
+    "raspberry"
+  ],
+  "R0913": [
+    "raspberry",
+    "honey",
+    "orange",
+    "blackcurrant"
+  ],
+  "R0914": [
+    "clove",
+    "orange",
+    "mango",
+    "cinnamon",
+    "lemon",
+    "dark_chocolate"
+  ],
+  "R0915": [
+    "toasted",
+    "orange",
+    "mango",
+    "mango",
+    "almond",
+    "honey",
+    "raspberry"
+  ],
+  "R0916": [
+    "raspberry",
+    "orange",
+    "mango",
+    "honey",
+    "blackcurrant"
+  ],
+  "R0917": [
+    "toasted",
+    "clove",
+    "honey",
+    "jasmine",
+    "caramel"
+  ],
+  "R0918": [
+    "toasted",
+    "raspberry",
+    "jasmine",
+    "caramel"
+  ],
+  "R0919": [
+    "cinnamon",
+    "rose",
+    "caramel",
+    "orange",
+    "clove"
+  ],
+  "R0920": [
+    "jasmine",
+    "cinnamon",
+    "hazelnut",
+    "blackcurrant",
+    "mango"
+  ],
+  "R0921": [
+    "toasted",
+    "caramel",
+    "clove",
+    "dark_chocolate",
+    "hazelnut",
+    "orange"
+  ],
+  "R0922": [
+    "caramel",
+    "honey",
+    "blackcurrant",
+    "lemon",
+    "lemon",
+    "toasted",
+    "clove",
+    "cinnamon"
+  ],
+  "R0923": [
+    "orange",
+    "almond",
+    "lemon",
+    "lemon",
+    "jasmine",
+    "jasmine",
+    "mango"
+  ],
+  "R0924": [
+    "jasmine",
+    "jasmine",
+    "orange",
+    "almond",
+    "pineapple"
+  ],
+  "R0925": [
+    "rose",
+    "blackcurrant",
+    "blackcurrant",
+    "almond",
+    "raspberry",
+    "mango"
+  ],
+  "R0926": [
+    "jasmine",
+    "jasmine",
+    "lemon",
+    "orange",
+    "orange",
+    "dark_chocolate",
+    "toasted",
+    "caramel",
+    "clove"
+  ],
+  "R0927": [
+    "dark_chocolate",
+    "pineapple",
+    "toasted",
+    "orange",
+    "caramel",
+    "honey"
+  ],
+  "R0928": [
+    "orange",
+    "hazelnut",
+    "hazelnut",
+    "almond",
+    "honey",
+    "lemon",
+    "blackcurrant",
+    "blackcurrant",
+    "dark_chocolate"
+  ],
+  "R0929": [
+    "orange",
+    "lemon",
+    "mango",
+    "rose",
+    "toasted",
+    "toasted",
+    "dark_chocolate"
+  ],
+  "R0930": [
+    "toasted",
+    "pineapple",
+    "caramel",
+    "mango",
+    "dark_chocolate",
+    "honey",
+    "honey",
+    "orange"
+  ],
+  "R0931": [
+    "pineapple",
+    "honey",
+    "orange",
+    "almond",
+    "caramel",
+    "hazelnut",
+    "blackcurrant",
+    "blackcurrant"
+  ],
+  "R0932": [
+    "mango",
+    "mango",
+    "cinnamon",
+    "rose",
+    "orange",
+    "hazelnut",
+    "hazelnut",
+    "caramel",
+    "caramel",
+    "raspberry"
+  ],
+  "R0933": [
+    "hazelnut",
+    "honey",
+    "pineapple",
+    "orange",
+    "cinnamon",
+    "almond",
+    "almond",
+    "mango"
+  ],
+  "R0934": [
+    "mango",
+    "jasmine",
+    "lemon"
+  ],
+  "R0935": [
+    "cinnamon",
+    "cinnamon",
+    "honey",
+    "almond",
+    "almond",
+    "caramel",
+    "blackcurrant",
+    "orange"
+  ],
+  "R0936": [
+    "cinnamon",
+    "dark_chocolate",
+    "jasmine",
+    "caramel",
+    "raspberry"
+  ],
+  "R0937": [
+    "rose",
+    "clove",
+    "orange"
+  ],
+  "R0938": [
+    "rose",
+    "blackcurrant",
+    "almond"
+  ],
+  "R0939": [
+    "clove",
+    "blackcurrant",
+    "honey"
+  ],
+  "R0940": [
+    "honey",
+    "raspberry",
+    "raspberry",
+    "clove"
+  ],
+  "R0941": [
+    "caramel",
+    "blackcurrant",
+    "jasmine"
+  ],
+  "R0942": [
+    "dark_chocolate",
+    "caramel",
+    "lemon",
+    "blackcurrant"
+  ],
+  "R0943": [
+    "honey",
+    "pineapple",
+    "pineapple",
+    "lemon",
+    "dark_chocolate",
+    "toasted"
+  ],
+  "R0944": [
+    "orange",
+    "orange",
+    "rose",
+    "rose",
+    "toasted",
+    "pineapple",
+    "caramel"
+  ],
+  "R0945": [
+    "orange",
+    "lemon",
+    "jasmine",
+    "honey",
+    "mango",
+    "rose",
+    "almond",
+    "almond"
+  ],
+  "R0946": [
+    "cinnamon",
+    "orange",
+    "honey",
+    "hazelnut",
+    "hazelnut",
+    "almond"
+  ],
+  "R0947": [
+    "cinnamon",
+    "rose",
+    "rose",
+    "jasmine",
+    "honey",
+    "caramel",
+    "caramel",
+    "clove",
+    "raspberry"
+  ],
+  "R0948": [
+    "cinnamon",
+    "caramel",
+    "raspberry"
+  ],
+  "R0949": [
+    "clove",
+    "pineapple",
+    "lemon",
+    "toasted",
+    "honey",
+    "cinnamon",
+    "cinnamon",
+    "hazelnut"
+  ],
+  "R0950": [
+    "honey",
+    "caramel",
+    "cinnamon",
+    "jasmine",
+    "dark_chocolate"
+  ],
+  "R0951": [
+    "blackcurrant",
+    "lemon",
+    "orange",
+    "toasted",
+    "jasmine",
+    "jasmine",
+    "mango"
+  ],
+  "R0952": [
+    "blackcurrant",
+    "blackcurrant",
+    "hazelnut",
+    "dark_chocolate",
+    "toasted",
+    "mango"
+  ],
+  "R0953": [
+    "almond",
+    "pineapple",
+    "pineapple",
+    "raspberry",
+    "cinnamon",
+    "dark_chocolate",
+    "caramel",
+    "jasmine"
+  ],
+  "R0954": [
+    "clove",
+    "pineapple",
+    "cinnamon",
+    "mango",
+    "caramel"
+  ],
+  "R0955": [
+    "honey",
+    "honey",
+    "almond",
+    "pineapple",
+    "cinnamon",
+    "cinnamon",
+    "toasted",
+    "blackcurrant"
+  ],
+  "R0956": [
+    "orange",
+    "raspberry",
+    "lemon",
+    "cinnamon",
+    "cinnamon",
+    "blackcurrant",
+    "honey",
+    "mango"
+  ],
+  "R0957": [
+    "raspberry",
+    "orange",
+    "cinnamon",
+    "cinnamon",
+    "toasted",
+    "pineapple",
+    "honey",
+    "hazelnut"
+  ],
+  "R0958": [
+    "caramel",
+    "blackcurrant",
+    "mango",
+    "jasmine",
+    "toasted",
+    "almond",
+    "cinnamon"
+  ],
+  "R0959": [
+    "raspberry",
+    "raspberry",
+    "almond",
+    "hazelnut"
+  ],
+  "R0960": [
+    "toasted",
+    "toasted",
+    "rose",
+    "clove",
+    "jasmine",
+    "honey",
+    "honey"
+  ]
+}

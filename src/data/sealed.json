@@ -1,0 +1,104 @@
+{
+  "denominator": 960,
+  "concepts": {
+    "lemon": {
+      "pairs": 272,
+      "rate": 0.2833333333333333
+    },
+    "orange": {
+      "pairs": 365,
+      "rate": 0.3802083333333333
+    },
+    "blackcurrant": {
+      "pairs": 254,
+      "rate": 0.26458333333333334
+    },
+    "raspberry": {
+      "pairs": 319,
+      "rate": 0.33229166666666665
+    },
+    "mango": {
+      "pairs": 340,
+      "rate": 0.3541666666666667
+    },
+    "pineapple": {
+      "pairs": 284,
+      "rate": 0.29583333333333334
+    },
+    "jasmine": {
+      "pairs": 336,
+      "rate": 0.35
+    },
+    "rose": {
+      "pairs": 240,
+      "rate": 0.25
+    },
+    "cinnamon": {
+      "pairs": 259,
+      "rate": 0.26979166666666665
+    },
+    "clove": {
+      "pairs": 300,
+      "rate": 0.3125
+    },
+    "almond": {
+      "pairs": 347,
+      "rate": 0.3614583333333333
+    },
+    "hazelnut": {
+      "pairs": 259,
+      "rate": 0.26979166666666665
+    },
+    "caramel": {
+      "pairs": 333,
+      "rate": 0.346875
+    },
+    "honey": {
+      "pairs": 390,
+      "rate": 0.40625
+    },
+    "dark_chocolate": {
+      "pairs": 249,
+      "rate": 0.259375
+    },
+    "toasted": {
+      "pairs": 332,
+      "rate": 0.3458333333333333
+    }
+  },
+  "categories": {
+    "citrus": {
+      "pairs": 522,
+      "rate": 0.54375
+    },
+    "berry": {
+      "pairs": 484,
+      "rate": 0.5041666666666667
+    },
+    "tropical": {
+      "pairs": 517,
+      "rate": 0.5385416666666667
+    },
+    "floral": {
+      "pairs": 494,
+      "rate": 0.5145833333333333
+    },
+    "spice": {
+      "pairs": 483,
+      "rate": 0.503125
+    },
+    "nut": {
+      "pairs": 515,
+      "rate": 0.5364583333333334
+    },
+    "sweet": {
+      "pairs": 586,
+      "rate": 0.6104166666666667
+    },
+    "roast": {
+      "pairs": 493,
+      "rate": 0.5135416666666667
+    }
+  },
+  "note": "hand-read sealed signatures, independent of the automated lexicon"
+}

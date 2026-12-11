@@ -1,0 +1,497 @@
+{
+  "batches": [
+    {
+      "id": "R1",
+      "zh": "2024 春季第一批",
+      "en": "2024 Spring round 1"
+    },
+    {
+      "id": "R2",
+      "zh": "2024 春季第二批",
+      "en": "2024 Spring round 2"
+    },
+    {
+      "id": "R3",
+      "zh": "2024 夏季第一批",
+      "en": "2024 Summer round 1"
+    },
+    {
+      "id": "R4",
+      "zh": "2024 夏季第二批",
+      "en": "2024 Summer round 2"
+    },
+    {
+      "id": "R5",
+      "zh": "2024 秋季第一批",
+      "en": "2024 Autumn round 1"
+    },
+    {
+      "id": "R6",
+      "zh": "2024 秋季第二批",
+      "en": "2024 Autumn round 2"
+    }
+  ],
+  "batchVersion": {
+    "R1": "v1",
+    "R2": "v1",
+    "R3": "v1",
+    "R4": "v2",
+    "R5": "v2",
+    "R6": "v2"
+  },
+  "categories": [
+    {
+      "id": "citrus",
+      "zh": "柑橘",
+      "en": "Citrus"
+    },
+    {
+      "id": "berry",
+      "zh": "莓果",
+      "en": "Berry"
+    },
+    {
+      "id": "tropical",
+      "zh": "热带水果",
+      "en": "Tropical"
+    },
+    {
+      "id": "floral",
+      "zh": "花香",
+      "en": "Floral"
+    },
+    {
+      "id": "spice",
+      "zh": "香料",
+      "en": "Spice"
+    },
+    {
+      "id": "nut",
+      "zh": "坚果",
+      "en": "Nut"
+    },
+    {
+      "id": "sweet",
+      "zh": "甜感",
+      "en": "Sweet"
+    },
+    {
+      "id": "roast",
+      "zh": "烘焙",
+      "en": "Roast"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "lemon",
+      "category": "citrus",
+      "zh": "柠檬",
+      "en": "Lemon",
+      "aliases": [
+        {
+          "s": "柠檬",
+          "lang": "zh"
+        },
+        {
+          "s": "柠檬皮",
+          "lang": "zh"
+        },
+        {
+          "s": "柠黄",
+          "lang": "zh"
+        },
+        {
+          "s": "lemon",
+          "lang": "en"
+        },
+        {
+          "s": "lemon peel",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "category": "citrus",
+      "zh": "橙子",
+      "en": "Orange",
+      "aliases": [
+        {
+          "s": "橙子",
+          "lang": "zh"
+        },
+        {
+          "s": "甜橙",
+          "lang": "zh"
+        },
+        {
+          "s": "橙皮",
+          "lang": "zh"
+        },
+        {
+          "s": "orange",
+          "lang": "en"
+        },
+        {
+          "s": "orange zest",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "blackcurrant",
+      "category": "berry",
+      "zh": "黑醋栗",
+      "en": "Blackcurrant",
+      "aliases": [
+        {
+          "s": "黑醋栗",
+          "lang": "zh"
+        },
+        {
+          "s": "黑加仑",
+          "lang": "zh",
+          "legacy": true
+        },
+        {
+          "s": "blackcurrant",
+          "lang": "en"
+        },
+        {
+          "s": "cassis",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "raspberry",
+      "category": "berry",
+      "zh": "覆盆子",
+      "en": "Raspberry",
+      "aliases": [
+        {
+          "s": "覆盆子",
+          "lang": "zh"
+        },
+        {
+          "s": "树莓",
+          "lang": "zh"
+        },
+        {
+          "s": "红莓",
+          "lang": "zh"
+        },
+        {
+          "s": "raspberry",
+          "lang": "en"
+        },
+        {
+          "s": "framboise",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "mango",
+      "category": "tropical",
+      "zh": "芒果",
+      "en": "Mango",
+      "aliases": [
+        {
+          "s": "芒果",
+          "lang": "zh"
+        },
+        {
+          "s": "杧果",
+          "lang": "zh"
+        },
+        {
+          "s": "mango",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "pineapple",
+      "category": "tropical",
+      "zh": "菠萝",
+      "en": "Pineapple",
+      "aliases": [
+        {
+          "s": "菠萝",
+          "lang": "zh"
+        },
+        {
+          "s": "凤梨",
+          "lang": "zh"
+        },
+        {
+          "s": "pineapple",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "jasmine",
+      "category": "floral",
+      "zh": "茉莉",
+      "en": "Jasmine",
+      "aliases": [
+        {
+          "s": "茉莉",
+          "lang": "zh"
+        },
+        {
+          "s": "茉莉花",
+          "lang": "zh"
+        },
+        {
+          "s": "jasmine",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "rose",
+      "category": "floral",
+      "zh": "玫瑰",
+      "en": "Rose",
+      "aliases": [
+        {
+          "s": "玫瑰",
+          "lang": "zh"
+        },
+        {
+          "s": "玫瑰花",
+          "lang": "zh"
+        },
+        {
+          "s": "rose",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "cinnamon",
+      "category": "spice",
+      "zh": "肉桂",
+      "en": "Cinnamon",
+      "aliases": [
+        {
+          "s": "肉桂",
+          "lang": "zh"
+        },
+        {
+          "s": "桂皮",
+          "lang": "zh"
+        },
+        {
+          "s": "cinnamon",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "clove",
+      "category": "spice",
+      "zh": "丁香",
+      "en": "Clove",
+      "aliases": [
+        {
+          "s": "丁香",
+          "lang": "zh"
+        },
+        {
+          "s": "丁子香",
+          "lang": "zh"
+        },
+        {
+          "s": "clove",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "almond",
+      "category": "nut",
+      "zh": "杏仁",
+      "en": "Almond",
+      "aliases": [
+        {
+          "s": "杏仁",
+          "lang": "zh"
+        },
+        {
+          "s": "almond",
+          "lang": "en"
+        },
+        {
+          "s": "marzipan",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "hazelnut",
+      "category": "nut",
+      "zh": "榛子",
+      "en": "Hazelnut",
+      "aliases": [
+        {
+          "s": "榛子",
+          "lang": "zh"
+        },
+        {
+          "s": "榛果",
+          "lang": "zh"
+        },
+        {
+          "s": "hazelnut",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "caramel",
+      "category": "sweet",
+      "zh": "焦糖",
+      "en": "Caramel",
+      "aliases": [
+        {
+          "s": "焦糖",
+          "lang": "zh"
+        },
+        {
+          "s": "太妃糖",
+          "lang": "zh"
+        },
+        {
+          "s": "caramel",
+          "lang": "en"
+        },
+        {
+          "s": "toffee",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "honey",
+      "category": "sweet",
+      "zh": "蜂蜜",
+      "en": "Honey",
+      "aliases": [
+        {
+          "s": "蜂蜜",
+          "lang": "zh"
+        },
+        {
+          "s": "蜜香",
+          "lang": "zh"
+        },
+        {
+          "s": "honey",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "dark_chocolate",
+      "category": "roast",
+      "zh": "黑巧克力",
+      "en": "Dark chocolate",
+      "aliases": [
+        {
+          "s": "黑巧克力",
+          "lang": "zh"
+        },
+        {
+          "s": "巧克力",
+          "lang": "zh"
+        },
+        {
+          "s": "dark chocolate",
+          "lang": "en"
+        },
+        {
+          "s": "chocolate",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "toasted",
+      "category": "roast",
+      "zh": "烤香",
+      "en": "Toasted",
+      "aliases": [
+        {
+          "s": "烤香",
+          "lang": "zh"
+        },
+        {
+          "s": "烘烤香",
+          "lang": "zh"
+        },
+        {
+          "s": "面包香",
+          "lang": "zh"
+        },
+        {
+          "s": "toasted",
+          "lang": "en"
+        },
+        {
+          "s": "baked",
+          "lang": "en"
+        }
+      ]
+    }
+  ],
+  "overrides": [
+    {
+      "s": "醋栗",
+      "lang": "zh",
+      "v1": "blackcurrant",
+      "v2": "raspberry"
+    },
+    {
+      "s": "currant",
+      "lang": "en",
+      "v1": "blackcurrant",
+      "v2": "raspberry"
+    }
+  ],
+  "events": [
+    {
+      "id": "ev-merge",
+      "type": "alias_merge",
+      "version": "v1",
+      "batch": "R1",
+      "concept": "blackcurrant",
+      "aliases": [
+        "黑醋栗",
+        "黑加仑"
+      ],
+      "zh": "早期两条别名「黑醋栗」「黑加仑」在合并词表时落入同一术语 blackcurrant。",
+      "en": "Two early aliases (黑醋栗 / 黑加仑) happened to merge into the same term blackcurrant.",
+      "status": "validated"
+    },
+    {
+      "id": "ev-semantic",
+      "type": "semantic_change",
+      "version": "v2",
+      "batch": "R4",
+      "concept": "raspberry",
+      "from": "blackcurrant",
+      "to": "raspberry",
+      "aliases": [
+        "醋栗",
+        "currant"
+      ],
+      "zh": "「醋栗 / currant」自 R4 起确实改了含义：早期指黑醋栗，后期评委用它指覆盆子。",
+      "en": "醋栗 / currant genuinely shifted meaning from R4: earlier blackcurrant, later raspberry.",
+      "status": "validated_by_sealed"
+    }
+  ]
+}

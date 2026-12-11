@@ -1,0 +1,242 @@
+[
+  {
+    "id": "JF01",
+    "zh": "评委 01",
+    "en": "Judge 01",
+    "biasCategory": "citrus"
+  },
+  {
+    "id": "JF02",
+    "zh": "评委 02",
+    "en": "Judge 02",
+    "biasCategory": "sweet"
+  },
+  {
+    "id": "JF03",
+    "zh": "评委 03",
+    "en": "Judge 03",
+    "biasCategory": "citrus"
+  },
+  {
+    "id": "JF04",
+    "zh": "评委 04",
+    "en": "Judge 04",
+    "biasCategory": "citrus"
+  },
+  {
+    "id": "JF05",
+    "zh": "评委 05",
+    "en": "Judge 05",
+    "biasCategory": "tropical"
+  },
+  {
+    "id": "JF06",
+    "zh": "评委 06",
+    "en": "Judge 06",
+    "biasCategory": "tropical"
+  },
+  {
+    "id": "JF07",
+    "zh": "评委 07",
+    "en": "Judge 07",
+    "biasCategory": "citrus"
+  },
+  {
+    "id": "JF08",
+    "zh": "评委 08",
+    "en": "Judge 08",
+    "biasCategory": "nut"
+  },
+  {
+    "id": "JF09",
+    "zh": "评委 09",
+    "en": "Judge 09",
+    "biasCategory": "tropical"
+  },
+  {
+    "id": "JF10",
+    "zh": "评委 10",
+    "en": "Judge 10",
+    "biasCategory": "tropical"
+  },
+  {
+    "id": "JF11",
+    "zh": "评委 11",
+    "en": "Judge 11",
+    "biasCategory": "nut"
+  },
+  {
+    "id": "JF12",
+    "zh": "评委 12",
+    "en": "Judge 12",
+    "biasCategory": "nut"
+  },
+  {
+    "id": "JF13",
+    "zh": "评委 13",
+    "en": "Judge 13",
+    "biasCategory": "floral"
+  },
+  {
+    "id": "JF14",
+    "zh": "评委 14",
+    "en": "Judge 14",
+    "biasCategory": "citrus"
+  },
+  {
+    "id": "JF15",
+    "zh": "评委 15",
+    "en": "Judge 15",
+    "biasCategory": "sweet"
+  },
+  {
+    "id": "JF16",
+    "zh": "评委 16",
+    "en": "Judge 16",
+    "biasCategory": "floral"
+  },
+  {
+    "id": "JF17",
+    "zh": "评委 17",
+    "en": "Judge 17",
+    "biasCategory": "spice"
+  },
+  {
+    "id": "JF18",
+    "zh": "评委 18",
+    "en": "Judge 18",
+    "biasCategory": "nut"
+  },
+  {
+    "id": "JF19",
+    "zh": "评委 19",
+    "en": "Judge 19",
+    "biasCategory": "berry"
+  },
+  {
+    "id": "JF20",
+    "zh": "评委 20",
+    "en": "Judge 20",
+    "biasCategory": "sweet"
+  },
+  {
+    "id": "JF21",
+    "zh": "评委 21",
+    "en": "Judge 21",
+    "biasCategory": "citrus"
+  },
+  {
+    "id": "JF22",
+    "zh": "评委 22",
+    "en": "Judge 22",
+    "biasCategory": "berry"
+  },
+  {
+    "id": "JF23",
+    "zh": "评委 23",
+    "en": "Judge 23",
+    "biasCategory": "sweet"
+  },
+  {
+    "id": "JF24",
+    "zh": "评委 24",
+    "en": "Judge 24",
+    "biasCategory": "sweet"
+  },
+  {
+    "id": "JF25",
+    "zh": "评委 25",
+    "en": "Judge 25",
+    "biasCategory": "citrus"
+  },
+  {
+    "id": "JF26",
+    "zh": "评委 26",
+    "en": "Judge 26",
+    "biasCategory": "floral"
+  },
+  {
+    "id": "JF27",
+    "zh": "评委 27",
+    "en": "Judge 27",
+    "biasCategory": "floral"
+  },
+  {
+    "id": "JF28",
+    "zh": "评委 28",
+    "en": "Judge 28",
+    "biasCategory": "tropical"
+  },
+  {
+    "id": "JF29",
+    "zh": "评委 29",
+    "en": "Judge 29",
+    "biasCategory": "floral"
+  },
+  {
+    "id": "JF30",
+    "zh": "评委 30",
+    "en": "Judge 30",
+    "biasCategory": "sweet"
+  },
+  {
+    "id": "JF31",
+    "zh": "评委 31",
+    "en": "Judge 31",
+    "biasCategory": "roast"
+  },
+  {
+    "id": "JF32",
+    "zh": "评委 32",
+    "en": "Judge 32",
+    "biasCategory": "nut"
+  },
+  {
+    "id": "JF33",
+    "zh": "评委 33",
+    "en": "Judge 33",
+    "biasCategory": "berry"
+  },
+  {
+    "id": "JF34",
+    "zh": "评委 34",
+    "en": "Judge 34",
+    "biasCategory": "spice"
+  },
+  {
+    "id": "JF35",
+    "zh": "评委 35",
+    "en": "Judge 35",
+    "biasCategory": "berry"
+  },
+  {
+    "id": "JF36",
+    "zh": "评委 36",
+    "en": "Judge 36",
+    "biasCategory": "berry"
+  },
+  {
+    "id": "JF37",
+    "zh": "评委 37",
+    "en": "Judge 37",
+    "biasCategory": "sweet"
+  },
+  {
+    "id": "JF38",
+    "zh": "评委 38",
+    "en": "Judge 38",
+    "biasCategory": "sweet"
+  },
+  {
+    "id": "JF39",
+    "zh": "评委 39",
+    "en": "Judge 39",
+    "biasCategory": "floral"
+  },
+  {
+    "id": "JF40",
+    "zh": "评委 40",
+    "en": "Judge 40",
+    "biasCategory": "floral"
+  }
+]

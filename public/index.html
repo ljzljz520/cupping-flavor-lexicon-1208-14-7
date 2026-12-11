@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>风味词杯测墙 · Flavour Cupping Wall</title>
+<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">◍</span>
+    <div>
+      <h1 data-i18n="title">风味词杯测墙</h1>
+      <p data-i18n="subtitle">手动合并同义词 · 原始评语可回溯 · 封存基准逐项校验</p>
+    </div>
+  </div>
+  <nav class="langswitch" aria-label="language">
+    <button id="lang-zh" class="active" data-lang="zh">中文</button>
+    <button id="lang-en" data-lang="en">English</button>
+  </nav>
+</header>
+
+<main>
+  <section class="stats" id="stats"></section>
+
+  <section class="panel wall">
+    <div class="panel-head">
+      <h2 data-i18n="wallTitle">风味提及墙</h2>
+      <div class="controls">
+        <select id="cat-filter" aria-label="filter"></select>
+        <button id="clear-merges" class="ghost" data-i18n="clear">清除手动合并</button>
+      </div>
+    </div>
+    <div class="hint" data-i18n="wallHint">勾选两个同义词后点「合并」；点任一杯签查看原始评语。</div>
+    <div class="legend" id="legend"></div>
+    <div class="wall-grid" id="wall-grid"></div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head">
+      <h2 data-i18n="sealTitle">封存基准校验</h2>
+      <button id="run-seal" class="solid" data-i18n="runSeal">运行封测</button>
+    </div>
+    <div id="seal-body" class="seal-body"><div class="empty" data-i18n="sealIdle">点击运行：硬拆 5 个译名、切换语言、注入独立评委、审计虚增旧词。</div></div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head">
+      <h2 data-i18n="ledgerTitle">词表迁移底簿</h2>
+      <div class="hint" data-i18n="ledgerHint">固定杯样底簿，分批前后原词份额、语义变更与真实检出；点击异常格还原可比人群。</div>
+    </div>
+    <div class="ledger-wrap"><table id="ledger-table" class="ledger"></table></div>
+    <div id="population" class="population"></div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head">
+      <h2 data-i18n="rescanTitle">主动重扫与评委偏好</h2>
+      <div class="hint" data-i18n="rescanHint">对同一评语场次重扫，按每位评委在该场次内的风味偏好加权。</div>
+    </div>
+    <div class="rescan" id="rescan"></div>
+  </section>
+</main>
+
+<aside id="drawer" class="drawer" aria-hidden="true">
+  <div class="drawer-head"><h3 id="drawer-title">原始评语</h3><button id="drawer-close" class="ghost">×</button></div>
+  <div id="drawer-body" class="drawer-body"></div>
+</aside>
+<div id="scrim" class="scrim" hidden></div>
+
+<script src="/i18n.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
