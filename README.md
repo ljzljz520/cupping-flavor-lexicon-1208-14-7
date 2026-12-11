@@ -1,14 +1,15 @@
 # 风味词杯测墙 · Flavour Cupping Wall
 
 零依赖 Node 应用：双语杯测墙、手动同义词合并、原始评语回溯、两套词表迁移底簿、
-封存基准校验，以及双核 8 万条/秒的归集吞吐基准。
+封存基准校验、教学样卡签发，以及双核 8 万条/秒的归集吞吐基准。
 
 ## 运行
 
 ```bash
 node scripts/generate-data.js   # 生成 960 条逐杯签、词表、封存真值（可重复）
-node test/run.js                # 19 项验收断言
+node test/run.js                # 31 项验收断言
 node scripts/bench-ingest.js --entries=200000 --workers=2
+node scripts/bench-teaching.js --cards=50000 --workers=4
 node server.js                  # http://localhost:4173
 ```
 
@@ -55,7 +56,31 @@ node server.js                  # http://localhost:4173
 `/api/rescan` 对同一评语场次重扫，输出 40 位评委各自的类别偏好画像与按偏好加权后的
 风味提及权重。
 
+## 教学样卡签发（`src/engine/teaching.js`，`/api/teaching`）
+
+老版本允许一位评委用好几个别名描述同一种风味；新版把规矩定死：
+
+- **独立评委口径**：统计单位是「独立评委是否提及该风味」。同一位评委在同一杯写再多
+  同义词也只算 1 次，提及率 = 提及评委数 / 全体评委数（默认培训门槛 `TRAINING_THRESHOLD = 0.15`）。
+  达到门槛的卡签发为 `enrolled`（卡号 `TC-<concept>`，确定性、可复算），不足的留在
+  `below_threshold`。
+- **待认不瞎合并**：译名归属一时定不下来的词面（`PENDING_SURFACES`，如「加仑莓」、
+  `cassis berry`）只进 `pending` 卡（`TC-PEND-<surface>`），即使提及率超过门槛也不并入
+  任一候选概念，等评审批定归属。
+- **迁移一致性**：同一批原评语分别按「1 项译名」和「拆成 3 项译名」迁读两次，按原评委
+  维度对账——每个概念的评委集合一致、提及率变化 < 0.5pp（`RATE_TOLERANCE_PP`），
+  已经入册的卡号一个不变。
+- **独立实签跨过门槛**：构造一张刚好差一位评委的卡，补进独立新评委的真实签名后，
+  卡顺利入册，且此前已入册的卡号保持不变。
+- **历史溯源**：100 份确定性生成的历史签样（含植入的异名双计、待认词与逐字重复），
+  `traceDoubleWeight` 准确拎出过去被重复计权的旧卡与对应译名；逐字重复同一词面不算
+  异名双计，零误报。同一审计在真实期刊上还原出 464 个旧异名双计事件。
+
 ## 吞吐
 
 `node scripts/bench-ingest.js --entries=200000 --workers=2` 在本机（2 worker）约
 **43 万条/秒**，远超 8 万条/秒目标。
+
+`node scripts/bench-teaching.js --cards=50000 --workers=4` 在 4 核上打开 5 万张卡并
+跑完整签发核算（独立评委归集、门槛判定、待认保留），墙钟约 **0.2 秒**，上限 1.1 秒；
+各 worker 算出的入册卡号集合一致。

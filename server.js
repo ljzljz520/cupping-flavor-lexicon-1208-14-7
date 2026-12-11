@@ -6,6 +6,10 @@ import { fileURLToPath } from "node:url";
 import { loadStore, migrationLedger, ledgerCellPopulation, rescanPreference, ledgerConsistency } from "./src/engine/store.js";
 import { aggregate, contributingSurfaces } from "./src/engine/aggregate.js";
 import { baselineReport, splitBenchmark, injectJudge, auditInflation, auditPairDetail, runAll } from "./src/engine/benchmark.js";
+import {
+  teachingReport, issueTeachingCards, migrationConsistency,
+  thresholdScenario, pendingHoldScenario, traceDoubleWeight, traceHistorySamples,
+} from "./src/engine/teaching.js";
 import { SPLIT } from "./src/engine/lexicon.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -167,6 +171,17 @@ const routes = {
     batches: store.vocab.batches, batchVersion: store.batchVersion,
   }),
   "GET /api/sealed": () => store.sealed,
+  "GET /api/teaching": () => teachingReport(store),
+  "GET /api/teaching/cards": () => issueTeachingCards(store.entries, store.lexicon, { concepts: store.vocab.concepts }),
+  "GET /api/teaching/consistency": () => migrationConsistency(store),
+  "GET /api/teaching/threshold": () => thresholdScenario(store),
+  "GET /api/teaching/pending": () => pendingHoldScenario(store),
+  "GET /api/teaching/trace": (url) => {
+    const n = Number(url.searchParams.get("samples") || 100);
+    const history = traceHistorySamples(store, n);
+    const trace = traceDoubleWeight(history.samples, store.makeLexicon({}, []));
+    return { ...trace, planted: history.planted, plantedCount: history.planted.length };
+  },
 };
 
 function serveStatic(res, pathname) {

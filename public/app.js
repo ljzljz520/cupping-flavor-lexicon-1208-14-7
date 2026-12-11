@@ -9,6 +9,7 @@ const state = {
   ledger: null,
   populationSurface: null,
   rescan: null,
+  teaching: null,
 };
 
 const t = () => I18N[state.lang];
@@ -44,9 +45,8 @@ function applyLang(lang) {
   }
   renderStatics();
   refresh();
+  if (state.teaching) renderTeaching(state.teaching);
 }
-
-// ---------- stats ----------
 function renderStatics() {
   $("#wall-grid").dataset.empty = t().none;
   const sel = $("#cat-filter");
@@ -446,12 +446,152 @@ function renderRescan() {
     </div>`;
 }
 
+// ---------- teaching cards ----------
+async function runTeaching() {
+  const btn = $("#run-teaching");
+  btn.disabled = true;
+  try {
+    const data = await api("/api/teaching");
+    state.teaching = data;
+    renderTeaching(data);
+  } catch (err) {
+    $("#teaching-body").innerHTML = `<div class="err">${esc(err.message)}</div>`;
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+function teachingStatusPill(status) {
+  const L = t();
+  if (status === "enrolled") return `<span class="pill ok">${esc(L.enrolled)}</span>`;
+  if (status === "pending") return `<span class="pill warn">${esc(L.pendingStatus)}</span>`;
+  return `<span class="pill">${esc(L.belowThreshold)}</span>`;
+}
+
+function renderTeaching(d) {
+  const L = t();
+  const B = L.teachingBlocks;
+  const lang = state.lang;
+  const cname = (cid) => {
+    const c = state.wall?.concepts.find((x) => x.id === cid);
+    return c ? c.name : cid;
+  };
+
+  const issuanceRows = d.issuance.cards.map((c) => `
+    <tr>
+      <td>${esc(c.cardId)}</td>
+      <td>${esc(lang === "zh" ? c.zh : c.en)}<div class="sub">${esc(c.concept)}</div></td>
+      <td class="num">${c.judgeCount}/${c.denominator}</td>
+      <td class="num">${pct(c.judgeRate)}</td>
+      <td class="num">${pct(c.threshold, 0)}</td>
+      <td>${teachingStatusPill(c.status)}</td>
+      <td style="text-align:left">${c.surfaces.slice(0, 4).map((s) => `<span class="chip">${esc(s.surface)}</span>`).join(" ")}</td>
+    </tr>`).join("");
+
+  const pendingRows = d.issuance.pendingCards.map((c) => `
+    <tr>
+      <td>${esc(c.cardId)}</td>
+      <td><b>${esc(c.surface)}</b><div class="sub">${c.lang.toUpperCase()}</div></td>
+      <td class="num">${c.judgeCount}/${c.denominator}</td>
+      <td class="num">${pct(c.judgeRate)}</td>
+      <td style="text-align:left">${c.candidates.map((cid) => `<span class="chip">${esc(cname(cid))}</span>`).join(" ")}</td>
+      <td>${teachingStatusPill(c.status)}</td>
+    </tr>`).join("");
+
+  const consistencyRows = d.consistency.rows.map((r) => `
+    <tr>
+      <td>${esc(lang === "zh" ? r.zh : r.en)}</td>
+      <td class="num">${r.oneTermJudges}</td>
+      <td class="num">${r.threeTermJudges}</td>
+      <td class="num">${pct(r.oneTermRate)}</td>
+      <td class="num">${pct(r.threeTermRate)}</td>
+      <td class="num">${pp(r.deltaPp)}</td>
+      <td>${r.sameJudges ? `<span class="pill ok">${esc(L.labels.pass)}</span>` : `<span class="pill warn">${esc(L.labels.fail)}</span>`}</td>
+    </tr>`).join("");
+
+  const ts = d.thresholdCrossing;
+  const ph = d.pendingHold;
+  const tr = d.trace;
+  const traceRows = tr.cards.map((c) => `
+    <tr>
+      <td>${esc(c.cardId)}</td>
+      <td>${esc(cname(c.concept))}</td>
+      <td class="num">${c.events}</td>
+      <td style="text-align:left">${c.surfaces.map((s) => `<span class="chip">${esc(s)}</span>`).join(" ")}</td>
+    </tr>`).join("");
+
+  $("#teaching-body").innerHTML = `
+    <div class="seal-block">
+      <h3>${esc(B.issuance)} ${passPill(d.issuance.enrolled.length > 0 && d.issuance.pendingCards.length === d.pendingRegistry.length)}</h3>
+      <div class="judutable"><table>
+        <thead><tr><th>${esc(L.cardId)}</th><th>${esc(L.judge)}</th><th style="text-align:right">${esc(L.independentJudges)}</th>
+          <th style="text-align:right">${esc(L.judgeRate)}</th><th style="text-align:right">${esc(L.thresholdCol)}</th><th></th><th>${esc(L.aliasList)}</th></tr></thead>
+        <tbody>${issuanceRows}${pendingRows}</tbody>
+      </table></div>
+    </div>
+
+    <div class="seal-block">
+      <h3>${esc(B.consistency)} ${passPill(d.consistency.ok)}</h3>
+      <div class="kv">
+        <div class="item"><div class="k">${esc(L.maxDelta)}</div><div class="v">${pp(d.consistency.maxDeltaPp)}</div>
+          <div class="deviation">&lt; ${pp(d.consistency.rateTolerancePp)}</div></div>
+        <div class="item"><div class="k">${esc(L.cardStable)}</div><div class="v">${d.consistency.sameEnrolled ? `<span class="pill ok">${esc(L.labels.pass)}</span>` : `<span class="pill warn">${esc(L.labels.fail)}</span>`}</div>
+          <div class="deviation">${d.consistency.enrolledIds.length} · ${esc(L.cardId)}</div></div>
+      </div>
+      <div class="judutable"><table>
+        <thead><tr><th>${esc(L.judge)}</th><th style="text-align:right">${esc(L.oneTerm)}</th><th style="text-align:right">${esc(L.threeTerm)}</th>
+          <th style="text-align:right">${esc(L.oneTerm)} ${esc(L.rate)}</th><th style="text-align:right">${esc(L.threeTerm)} ${esc(L.rate)}</th>
+          <th style="text-align:right">Δ</th><th></th></tr></thead>
+        <tbody>${consistencyRows}</tbody>
+      </table></div>
+      <div class="hint">${esc(d.consistency.note)}</div>
+    </div>
+
+    <div class="seal-block">
+      <h3>${esc(B.threshold)} ${passPill(ts.ok)}</h3>
+      <div class="kv">
+        <div class="item"><div class="k">${esc(L.beforeInjection)}</div><div class="v">${pct(ts.before.judgeRate)}</div>
+          <div class="deviation">${ts.before.judgeCount}/${ts.before.denominator} · ${teachingStatusPill(ts.before.status)}</div></div>
+        <div class="item"><div class="k">${esc(L.afterInjection)}</div><div class="v">${pct(ts.after.judgeRate)}</div>
+          <div class="deviation">${ts.after.judgeCount}/${ts.after.denominator} · ${teachingStatusPill(ts.after.status)}</div></div>
+        <div class="item"><div class="k">${esc(L.cardId)}</div><div class="v" style="font-size:14px">${esc(ts.before.cardId)}</div>
+          <div class="deviation">${ts.priorCardsStable ? esc(L.cardStable) : ""}</div></div>
+      </div>
+      <div class="hint">${esc(ts.note)}</div>
+    </div>
+
+    <div class="seal-block">
+      <h3>${esc(B.pending)} ${passPill(ph.ok)}</h3>
+      <div class="kv">
+        <div class="item"><div class="k">${esc(L.pendingCandidates)}</div><div class="v" style="font-size:13px">${ph.candidates.map((c) => `<span class="chip">${esc(cname(c))}</span>`).join(" ")}</div></div>
+        <div class="item"><div class="k">${esc(L.judgeRate)}</div><div class="v">${pct(ph.judgeRate)}</div>
+          <div class="deviation">${ph.judgeCount}/${ph.denominator} · ≥ ${pct(ph.threshold, 0)} ${esc(L.pendingStatus)}</div></div>
+      </div>
+      <div class="hint">${esc(ph.note)}</div>
+    </div>
+
+    <div class="seal-block">
+      <h3>${esc(B.trace)} ${passPill(tr.eventCount === tr.plantedCount)}</h3>
+      <div class="kv">
+        <div class="item"><div class="k">${esc(L.tracePlanted)}</div><div class="v">${tr.plantedCount}</div></div>
+        <div class="item"><div class="k">${esc(L.traceRecovered)}</div><div class="v">${tr.eventCount}</div></div>
+        <div class="item"><div class="k">${esc(L.legacyWeight)} → ${esc(L.correctedWeight)}</div><div class="v">2 → 1</div></div>
+      </div>
+      <div class="judutable"><table>
+        <thead><tr><th>${esc(L.cardId)}</th><th>${esc(L.judge)}</th><th style="text-align:right">${esc(L.traceEvents)}</th><th>${esc(L.aliasList)}</th></tr></thead>
+        <tbody>${traceRows}</tbody>
+      </table></div>
+      <div class="hint">${esc(L.traceClean)}</div>
+    </div>`;
+}
+
 // ---------- wiring ----------
 $("#lang-zh").addEventListener("click", () => applyLang("zh"));
 $("#lang-en").addEventListener("click", () => applyLang("en"));
 $("#cat-filter").addEventListener("change", (e) => { state.catFilter = e.target.value; renderWall(); });
 $("#clear-merges").addEventListener("click", () => { state.merges = []; state.selected.clear(); refresh(); });
 $("#run-seal").addEventListener("click", runSeal);
+$("#run-teaching").addEventListener("click", runTeaching);
 $("#drawer-close").addEventListener("click", () => toggleDrawer(false));
 $("#scrim").addEventListener("click", () => toggleDrawer(false));
 
